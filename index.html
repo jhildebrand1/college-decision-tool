@@ -935,6 +935,8 @@
                                         <a id="linkOfficial" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-globe"></i> Official Site</a>
                                         <a id="linkAdmissions" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #27ae60;"><i class="fas fa-user-graduate"></i> Admissions</a>
                                         <a id="linkBio" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #8e44ad;"><i class="fas fa-dna"></i> Biochem / Bio Dept</a>
+                                        <a id="linkHousing" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #e67e22;"><i class="fas fa-bed"></i> Housing & Dorms</a>
+                                        <a id="linkTuition" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #16a085;"><i class="fas fa-dollar-sign"></i> Tuition & Costs</a>
                                     </div>
                                     
                                     <div class="info-item-label" style="margin-top: 4px;">Research Portals</div>
@@ -1602,13 +1604,21 @@
             document.getElementById('profHousing').textContent = data.housing || '--';
             document.getElementById('profMedical').textContent = data.medical || '--';
 
-            const links = data.links || {};
-            document.getElementById('linkOfficial').href = links.official || '#';
-            document.getElementById('linkAdmissions').href = links.admissions || '#';
-            document.getElementById('linkBio').href = links.bio_dept || '#';
-
             const officialTitle = data.displayName || (sObj ? sObj.displayName : schoolKey);
             const queryTitle = encodeURIComponent(officialTitle);
+
+            const links = data.links || {};
+            document.getElementById('linkOfficial').href = links.official || '#';
+            document.getElementById('linkAdmissions').href = resolveInstitutionalLink(links, 'admissions', 'admissions future students', officialTitle);
+            document.getElementById('linkBio').href = resolveInstitutionalLink(links, 'bio_dept', 'biochemistry biology undergraduate', officialTitle);
+            const linkHousing = document.getElementById('linkHousing');
+            if (linkHousing) {
+                linkHousing.href = resolveInstitutionalLink(links, 'housing', 'housing dorms residence halls', officialTitle);
+            }
+            const linkTuition = document.getElementById('linkTuition');
+            if (linkTuition) {
+                linkTuition.href = resolveInstitutionalLink(links, 'tuition', 'undergraduate tuition cost of attendance', officialTitle);
+            }
 
             document.getElementById('linkRMP').href = `https://www.ratemyprofessors.com/search/professors?q=${queryTitle}`;
             document.getElementById('linkUSNews').href = `https://www.google.com/search?q=${queryTitle}+US+News+college+ranking`;
@@ -1771,6 +1781,21 @@
                 div.appendChild(img);
                 gallery.appendChild(div);
             });
+        }
+
+        function resolveInstitutionalLink(links, key, fallbackTopic, officialTitle) {
+            if (links && links[key] && links[key].trim() !== '') {
+                return links[key];
+            }
+            if (links && links.official) {
+                try {
+                    const host = new URL(links.official).hostname.replace(/^www\./, '');
+                    return `https://www.google.com/search?q=${encodeURIComponent(`site:${host} ${fallbackTopic}`)}`;
+                } catch (e) {
+                    // Fall through to general search
+                }
+            }
+            return `https://www.google.com/search?q=${encodeURIComponent(`${officialTitle} ${fallbackTopic}`)}`;
         }
 
         function updateMapFrame(schoolKey) {

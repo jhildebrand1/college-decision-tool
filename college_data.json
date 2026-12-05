@@ -174,7 +174,9 @@
         "links": {
           "official": "https://www.arizona.edu",
           "admissions": "https://admissions.arizona.edu",
-          "bio_dept": "https://cbc.arizona.edu/undergraduate-studies/biochemistry"
+          "bio_dept": "https://cbc.arizona.edu/undergraduate-studies/biochemistry",
+          "housing": "https://housing.arizona.edu/",
+          "tuition": "https://financialaid.arizona.edu/cost/overview"
         }
       },
       "cost_notes": "Fall 2027 tuition frozen at $38.4k plus $15k Early Action merit floor (~$23,170 Year 1 tuition/fees; low Tucson off-campus rent).",
@@ -241,7 +243,9 @@
         "links": {
           "official": "https://www.colostate.edu",
           "admissions": "https://admissions.colostate.edu",
-          "bio_dept": "https://www.bmb.colostate.edu/"
+          "bio_dept": "https://www.bmb.colostate.edu/",
+          "housing": "https://housing.colostate.edu/",
+          "tuition": "https://thehub.colostate.edu/billing-payments/tuition-and-fees/"
         }
       },
       "cost_notes": "WUE tuition rate locked in from Day 1 with no merit lottery.",
@@ -308,7 +312,9 @@
         "links": {
           "official": "https://www.sdsu.edu",
           "admissions": "https://admissions.sdsu.edu",
-          "bio_dept": "https://biology.sdsu.edu/bachelors-programs/"
+          "bio_dept": "https://biology.sdsu.edu/bachelors-programs/",
+          "housing": "https://housing.sdsu.edu/",
+          "tuition": "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance/cost-of-attendance-tables"
         }
       },
       "cost_notes": "In-state CA baseline tuition/fees (~$9,662/yr before housing) makes it the lowest-cost option on the list.",
@@ -375,7 +381,9 @@
         "links": {
           "official": "https://sc.edu",
           "admissions": "https://sc.edu/admissions/",
-          "bio_dept": "https://sc.edu/study/majors_and_degrees/biochemistry-and-molecular-biology-bs.php"
+          "bio_dept": "https://sc.edu/study/majors_and_degrees/biochemistry-and-molecular-biology-bs.php",
+          "housing": "https://www.sc.edu/about/offices_and_divisions/housing/index.php",
+          "tuition": "https://www.sc.edu/admissions/tuition-and-aid/index.php"
         }
       },
       "cost_notes": "High baseline OOS sticker price unless spring OOS merit tiers award tuition reductions.",
@@ -441,8 +449,10 @@
         },
         "links": {
           "official": "https://www.utah.edu",
-          "admissions": "https://admissions.utah.edu",
-          "bio_dept": "https://www.biology.utah.edu/undergraduate-biology-degree-options/"
+          "admissions": "https://www.utah.edu/future-students/",
+          "bio_dept": "https://www.biology.utah.edu/undergraduate-biology-degree-options/",
+          "housing": "https://www.housing.utah.edu/",
+          "tuition": "https://bursar.utah.edu/undergraduate-tuition/"
         }
       },
       "cost_notes": "Full OOS baseline unless qualifying for WUE or establishing 12-month Utah residency after freshman year.",
@@ -509,7 +519,9 @@
         "links": {
           "official": "https://oregonstate.edu",
           "admissions": "https://admissions.oregonstate.edu",
-          "bio_dept": "https://biochem.oregonstate.edu/"
+          "bio_dept": "https://biochem.oregonstate.edu/",
+          "housing": "https://uhds.oregonstate.edu/",
+          "tuition": "https://admissions.oregonstate.edu/cost-and-aid"
         }
       },
       "cost_notes": "High pre-WUE OOS baseline; drops significantly if awarded competitive WUE or Provost merit.",
@@ -575,8 +587,10 @@
         },
         "links": {
           "official": "https://www.asu.edu",
-          "admissions": "https://admissions.asu.edu",
-          "bio_dept": "https://degrees.asu.edu/bachelors/major/ASU00/LABSCBS/biological-sciences"
+          "admissions": "https://yourfuture.asu.edu/",
+          "bio_dept": "https://degrees.asu.edu/bachelors/major/ASU00/LABSCBS/biological-sciences",
+          "housing": "https://housing.asu.edu/",
+          "tuition": "https://tuition.asu.edu/"
         }
       },
       "cost_notes": "Confirmed $19,500/yr combined merit/NAU aid makes ASU one of the lowest net-cost out-of-state options on the list.",
