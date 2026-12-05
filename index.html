@@ -1056,6 +1056,9 @@
                                     <a id="linkDirections" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
                                         <i class="fas fa-route"></i> Directions from San Diego
                                     </a>
+                                    <a id="linkTripAdvisor" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-compass"></i> Things to Do
+                                    </a>
                                 </div>
                             </div>
                             <div class="map-frame-wrapper">
@@ -1740,6 +1743,12 @@
             if (linkDirections) {
                 const destination = hasCoords ? `${coords.lat},${coords.lng}` : placeQuery;
                 linkDirections.href = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('San Diego, CA')}&destination=${destination}`;
+            }
+
+            const linkTripAdvisor = document.getElementById('linkTripAdvisor');
+            if (linkTripAdvisor) {
+                const cityTarget = locationStr || officialTitle;
+                linkTripAdvisor.href = `https://www.google.com/search?q=${encodeURIComponent(`things to do in ${cityTarget} site:tripadvisor.com/Attractions`)}`;
             }
 
             const gallery = document.getElementById('profileGallery');
