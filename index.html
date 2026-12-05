@@ -503,6 +503,32 @@
             border: none;
         }
 
+        .map-frame-wrapper {
+            width: 100%;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 1px solid var(--border, #e0e0e0);
+            height: clamp(420px, 60vh, 620px);
+        }
+
+        .profile-section.map-fullscreen {
+            position: fixed;
+            inset: 0;
+            z-index: 1050;
+            border-radius: 0;
+            margin: 0;
+            padding: 16px 20px;
+            display: flex;
+            flex-direction: column;
+            background-color: #ffffff;
+        }
+
+        .profile-section.map-fullscreen .map-frame-wrapper {
+            flex: 1;
+            height: auto;
+            min-height: 0;
+        }
+
         .major-selector {
             margin-bottom: 20px;
         }
@@ -841,10 +867,23 @@
 
                         <!-- Gallery & Video Tour -->
                         <div class="profile-section">
-                            <div class="profile-section-title"><i class="fas fa-camera"></i> Campus Gallery & Video Tour</div>
+                            <div class="profile-section-title" style="justify-content: space-between; flex-wrap: wrap;">
+                                <span><i class="fas fa-camera"></i> Campus Gallery & Video Tour</span>
+                                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                    <a id="linkGoogleImages" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-search"></i> Google Images
+                                    </a>
+                                    <a id="linkYouTubeTours" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fab fa-youtube"></i> YouTube Tours
+                                    </a>
+                                    <a id="linkCampusReel" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-video"></i> CampusReel
+                                    </a>
+                                </div>
+                            </div>
                             <div class="gallery" id="profileGallery"></div>
                             <div class="video-player" id="videoContainer">
-                                <iframe id="profileVideo" src="" allowfullscreen></iframe>
+                                <iframe id="profileVideo" src="" loading="lazy" allowfullscreen></iframe>
                             </div>
                         </div>
 
@@ -902,6 +941,7 @@
                                     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
                                         <a id="linkRMP" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-chalkboard-teacher"></i> RateMyProf</a>
                                         <a id="linkUSNews" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-award"></i> US News</a>
+                                        <a id="linkNiche" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-star"></i> Niche</a>
                                         <a id="linkReddit" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fab fa-reddit"></i> Reddit</a>
                                         <a id="linkTikTok" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fab fa-tiktok"></i> TikTok</a>
                                     </div>
@@ -997,9 +1037,28 @@
                         </div>
 
                         <!-- Map Section -->
-                        <div class="profile-section">
-                            <div class="profile-section-title"><i class="fas fa-map-marker-alt"></i> Location & Campus Map</div>
-                            <div style="width: 100%; border-radius: 8px; overflow: hidden; border: 1px solid var(--border, #e0e0e0); height: 350px;">
+                        <div class="profile-section" id="mapSection">
+                            <div class="profile-section-title" style="justify-content: space-between; flex-wrap: wrap;">
+                                <span><i class="fas fa-map-marker-alt"></i> Location & Campus Map</span>
+                                <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                                    <button type="button" id="btnToggleMapType" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-satellite"></i> <span id="mapTypeLabel">Satellite View</span>
+                                    </button>
+                                    <button type="button" id="btnExpandMap" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-expand"></i> <span id="expandMapLabel">Full Screen</span>
+                                    </button>
+                                    <a id="linkStreetView" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-street-view"></i> 360° Street View
+                                    </a>
+                                    <a id="linkMapsPhotos" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-images"></i> Maps Photos
+                                    </a>
+                                    <a id="linkDirections" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;">
+                                        <i class="fas fa-route"></i> Directions from San Diego
+                                    </a>
+                                </div>
+                            </div>
+                            <div class="map-frame-wrapper">
                                 <iframe id="profMapFrame" width="100%" height="100%" style="border:0;" loading="lazy" src=""></iframe>
                             </div>
                         </div>
@@ -1035,6 +1094,9 @@
         let isAxisFlipped = false;
         let activeMetricId = null;
         let activeSchoolName = null;
+        let isSatelliteMap = false;
+        let isMapFullscreen = false;
+        let currentProfileSchoolKey = null;
 
         const scoreClassMap = {
             5: 'high',
@@ -1081,6 +1143,7 @@
                     const schoolCode = item.school;
                     const mascot = item.mascot || "";
                     const location = item.location || "";
+                    const coordinates = item.coordinates || null;
                     const prof = item.profile || {};
                     const cds = item.cds_2025_2026 || {};
                     const undergrad = cds.enrollment?.undergraduate || 0;
@@ -1098,6 +1161,7 @@
                         displayName: officialName,
                         fullTitle: fullTitle,
                         location: location,
+                        coordinates: coordinates,
                         undergradEnrollment: undergrad,
                         gradEnrollment: grad,
                         totalEnrollment: undergrad + grad,
@@ -1125,7 +1189,8 @@
                         schoolLogo: prof.school_logo,
                         costNotes: item.cost_notes || "",
                         cds_2025_2026: cds,
-                        profile: prof
+                        profile: prof,
+                        coordinates: coordinates
                     };
                 });
 
@@ -1544,6 +1609,10 @@
 
             document.getElementById('linkRMP').href = `https://www.ratemyprofessors.com/search/professors?q=${queryTitle}`;
             document.getElementById('linkUSNews').href = `https://www.google.com/search?q=${queryTitle}+US+News+college+ranking`;
+            const linkNiche = document.getElementById('linkNiche');
+            if (linkNiche) {
+                linkNiche.href = `https://www.google.com/search?q=${encodeURIComponent(`${officialTitle} site:niche.com/colleges`)}`;
+            }
             document.getElementById('linkReddit').href = `https://www.reddit.com/search/?q=${queryTitle}&type=sr`;
             document.getElementById('linkTikTok').href = `https://www.tiktok.com/search?q=${queryTitle}+college+tour`;
 
@@ -1632,22 +1701,106 @@
                 videoContainer.style.display = 'none';
             }
 
-            const mapFrame = document.getElementById('profMapFrame');
-            if (mapFrame) {
-                const locationStr = sObj ? sObj.location : '';
-                const query = encodeURIComponent(`${officialTitle} ${locationStr} campus`);
-                mapFrame.src = `https://maps.google.com/maps?q=${query}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
+            currentProfileSchoolKey = schoolKey;
+            updateMapFrame(schoolKey);
+
+            const locationStr = sObj ? sObj.location : '';
+            const coords = data.coordinates || (sObj ? sObj.coordinates : null);
+            const hasCoords = coords && typeof coords.lat === 'number' && typeof coords.lng === 'number';
+            const placeQuery = encodeURIComponent(`${officialTitle}${locationStr ? ' ' + locationStr : ''}`);
+
+            const linkStreetView = document.getElementById('linkStreetView');
+            if (linkStreetView) {
+                linkStreetView.href = hasCoords
+                    ? `https://www.google.com/maps/@?api=1&map_action=pano&viewpoint=${coords.lat},${coords.lng}`
+                    : `https://www.google.com/maps/search/?api=1&query=${placeQuery}`;
+            }
+
+            const linkMapsPhotos = document.getElementById('linkMapsPhotos');
+            if (linkMapsPhotos) {
+                linkMapsPhotos.href = `https://www.google.com/maps/search/?api=1&query=${placeQuery}`;
+            }
+
+            const linkGoogleImages = document.getElementById('linkGoogleImages');
+            if (linkGoogleImages) {
+                linkGoogleImages.href = `https://www.google.com/search?tbm=isch&q=${encodeURIComponent(`${officialTitle} campus`)}`;
+            }
+
+            const linkYouTubeTours = document.getElementById('linkYouTubeTours');
+            if (linkYouTubeTours) {
+                linkYouTubeTours.href = `https://www.youtube.com/results?search_query=${encodeURIComponent(`${officialTitle} campus tour`)}`;
+            }
+
+            const linkCampusReel = document.getElementById('linkCampusReel');
+            if (linkCampusReel) {
+                linkCampusReel.href = `https://www.google.com/search?q=${encodeURIComponent(`${officialTitle} site:campusreel.org`)}`;
+            }
+
+            const linkDirections = document.getElementById('linkDirections');
+            if (linkDirections) {
+                const destination = hasCoords ? `${coords.lat},${coords.lng}` : placeQuery;
+                linkDirections.href = `https://www.google.com/maps/dir/?api=1&origin=${encodeURIComponent('San Diego, CA')}&destination=${destination}`;
             }
 
             const gallery = document.getElementById('profileGallery');
-            [data.photo1, data.photo2, data.photo3].forEach(imgSrc => {
-                if (imgSrc && imgSrc.trim() !== '') {
-                    const div = document.createElement('div');
-                    div.className = 'gallery-item';
-                    div.innerHTML = `<img src="${imgSrc}" alt="Campus Image" onclick="openLightbox('${imgSrc}')">`;
-                    gallery.appendChild(div);
-                }
+            const photos = [data.photo1, data.photo2, data.photo3].filter(imgSrc => imgSrc && imgSrc.trim() !== '');
+            gallery.style.display = photos.length > 0 ? '' : 'none';
+            photos.forEach(imgSrc => {
+                const div = document.createElement('div');
+                div.className = 'gallery-item';
+                const img = document.createElement('img');
+                img.src = imgSrc;
+                img.alt = `${officialTitle} Campus Image`;
+                img.loading = 'lazy';
+                img.addEventListener('click', () => openLightbox(imgSrc));
+                img.addEventListener('error', () => {
+                    div.remove();
+                    if (gallery.children.length === 0) {
+                        gallery.style.display = 'none';
+                    }
+                });
+                div.appendChild(img);
+                gallery.appendChild(div);
             });
+        }
+
+        function updateMapFrame(schoolKey) {
+            const mapFrame = document.getElementById('profMapFrame');
+            if (!mapFrame || !schoolKey) return;
+
+            const data = profilesData[schoolKey.toLowerCase()];
+            if (!data) return;
+
+            const sObj = schools.find(item => item.fullName.toLowerCase() === schoolKey.toLowerCase());
+            const officialTitle = data.displayName || (sObj ? sObj.displayName : schoolKey);
+            const locationStr = sObj ? sObj.location : '';
+            const query = encodeURIComponent(`${officialTitle} ${locationStr} campus`);
+            const coords = data.coordinates || (sObj ? sObj.coordinates : null);
+            const hasCoords = coords && typeof coords.lat === 'number' && typeof coords.lng === 'number';
+            const mapTypeParam = isSatelliteMap ? 'h' : '';
+            const zoom = hasCoords ? 16 : 15;
+            const qParam = hasCoords ? `${coords.lat},${coords.lng}` : query;
+
+            mapFrame.src = `https://maps.google.com/maps?q=${qParam}&t=${mapTypeParam}&z=${zoom}&ie=UTF8&iwloc=&output=embed`;
+        }
+
+        function setMapFullscreen(expanded) {
+            const mapSection = document.getElementById('mapSection');
+            const expandBtn = document.getElementById('btnExpandMap');
+            if (!mapSection || !expandBtn) return;
+
+            isMapFullscreen = Boolean(expanded);
+            mapSection.classList.toggle('map-fullscreen', isMapFullscreen);
+            document.body.style.overflow = isMapFullscreen ? 'hidden' : '';
+
+            const icon = expandBtn.querySelector('i');
+            const label = document.getElementById('expandMapLabel');
+            if (icon) {
+                icon.className = isMapFullscreen ? 'fas fa-compress' : 'fas fa-expand';
+            }
+            if (label) {
+                label.textContent = isMapFullscreen ? 'Exit Full Screen' : 'Full Screen';
+            }
         }
 
         function formatCurrency(val) {
@@ -1868,6 +2021,37 @@
 
             const schoolSelect = document.getElementById('selectProfileSchool');
             if (schoolSelect) schoolSelect.addEventListener('change', function() { updateProfileInfo(this.value); });
+
+            const toggleMapBtn = document.getElementById('btnToggleMapType');
+            if (toggleMapBtn) {
+                toggleMapBtn.addEventListener('click', () => {
+                    isSatelliteMap = !isSatelliteMap;
+                    const icon = toggleMapBtn.querySelector('i');
+                    const label = document.getElementById('mapTypeLabel');
+                    if (icon) {
+                        icon.className = isSatelliteMap ? 'fas fa-map' : 'fas fa-satellite';
+                    }
+                    if (label) {
+                        label.textContent = isSatelliteMap ? 'Map View' : 'Satellite View';
+                    }
+                    if (currentProfileSchoolKey) {
+                        updateMapFrame(currentProfileSchoolKey);
+                    }
+                });
+            }
+
+            const expandMapBtn = document.getElementById('btnExpandMap');
+            if (expandMapBtn) {
+                expandMapBtn.addEventListener('click', () => setMapFullscreen(!isMapFullscreen));
+            }
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape') {
+                    if (isMapFullscreen) setMapFullscreen(false);
+                    const lightbox = document.getElementById('imageLightbox');
+                    if (lightbox && lightbox.classList.contains('open')) closeLightbox();
+                }
+            });
         }
 
         window.addEventListener('load', loadJSONData);

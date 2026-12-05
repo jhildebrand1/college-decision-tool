@@ -148,6 +148,10 @@
       "school": "UA",
       "mascot": "Wildcats",
       "location": "Tucson, AZ",
+      "coordinates": {
+        "lat": 32.2319,
+        "lng": -110.9501
+      },
       "profile": {
         "official_name": "The University of Arizona",
         "academic_calendar": "Semester",
@@ -211,6 +215,10 @@
       "school": "CSU",
       "mascot": "Rams",
       "location": "Fort Collins, CO",
+      "coordinates": {
+        "lat": 40.5762,
+        "lng": -105.0860
+      },
       "profile": {
         "official_name": "Colorado State University",
         "academic_calendar": "Semester",
@@ -274,6 +282,10 @@
       "school": "SDSU",
       "mascot": "Aztecs",
       "location": "San Diego, CA",
+      "coordinates": {
+        "lat": 32.7757,
+        "lng": -117.0719
+      },
       "profile": {
         "official_name": "San Diego State University",
         "academic_calendar": "Semester",
@@ -337,6 +349,10 @@
       "school": "UofSC",
       "mascot": "Gamecocks",
       "location": "Columbia, SC",
+      "coordinates": {
+        "lat": 33.9940,
+        "lng": -81.0298
+      },
       "profile": {
         "official_name": "University of South Carolina",
         "academic_calendar": "Semester",
@@ -400,6 +416,10 @@
       "school": "UofU",
       "mascot": "Utes",
       "location": "Salt Lake City, UT",
+      "coordinates": {
+        "lat": 40.7649,
+        "lng": -111.8421
+      },
       "profile": {
         "official_name": "University of Utah",
         "academic_calendar": "Semester",
@@ -463,6 +483,10 @@
       "school": "OSU",
       "mascot": "Beavers",
       "location": "Corvallis, OR",
+      "coordinates": {
+        "lat": 44.5638,
+        "lng": -123.2794
+      },
       "profile": {
         "official_name": "Oregon State University",
         "academic_calendar": "Quarter",
@@ -526,6 +550,10 @@
       "school": "ASU",
       "mascot": "Sun Devils",
       "location": "Tempe, AZ",
+      "coordinates": {
+        "lat": 33.4242,
+        "lng": -111.9281
+      },
       "profile": {
         "official_name": "Arizona State University Campus Immersion",
         "academic_calendar": "Semester",
