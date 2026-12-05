@@ -720,6 +720,469 @@
                 justify-content: space-around;
             }
         }
+
+        /* TAB 3: Career & Major Guide */
+        .career-container {
+            display: flex;
+            flex-direction: column;
+            gap: 24px;
+        }
+
+        .career-sticky-bar {
+            position: sticky;
+            top: 0;
+            z-index: 50;
+            background: rgba(255, 255, 255, 0.96);
+            backdrop-filter: blur(6px);
+            border: 1px solid var(--border, #e0e0e0);
+            border-radius: 10px;
+            padding: 14px 18px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.06);
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 14px;
+            flex-wrap: wrap;
+        }
+
+        .track-toggle-group {
+            display: inline-flex;
+            background: #f1f3f5;
+            padding: 4px;
+            border-radius: 8px;
+            gap: 4px;
+            flex-wrap: wrap;
+        }
+
+        .track-toggle-btn {
+            border: none;
+            background: transparent;
+            color: #495057;
+            font-size: 13px;
+            font-weight: 600;
+            padding: 7px 14px;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: all 0.15s ease;
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .track-toggle-btn:hover {
+            color: #1a1a1a;
+            background: rgba(255,255,255,0.6);
+        }
+
+        .track-toggle-btn.active[data-track="both"] {
+            background: #0066cc;
+            color: #ffffff;
+            box-shadow: 0 1px 4px rgba(0,102,204,0.3);
+        }
+
+        .track-toggle-btn.active[data-track="biochem"] {
+            background: #8e44ad;
+            color: #ffffff;
+            box-shadow: 0 1px 4px rgba(142,68,173,0.3);
+        }
+
+        .track-toggle-btn.active[data-track="env_eng"] {
+            background: #0e7490;
+            color: #ffffff;
+            box-shadow: 0 1px 4px rgba(14,116,144,0.3);
+        }
+
+        .career-jump-nav {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            align-items: center;
+        }
+
+        .jump-pill {
+            font-size: 12px;
+            font-weight: 600;
+            color: #444;
+            background: #f8f9fa;
+            border: 1px solid #e0e0e0;
+            padding: 5px 10px;
+            border-radius: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            transition: all 0.15s;
+        }
+
+        .jump-pill:hover {
+            background: #e6f0ff;
+            border-color: #0066cc;
+            color: #0066cc;
+        }
+
+        .criteria-strip {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+            gap: 12px;
+        }
+
+        .criteria-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 12px 14px;
+        }
+
+        .criteria-card-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #0066cc;
+            margin-bottom: 4px;
+            display: flex;
+            align-items: center;
+            gap: 7px;
+        }
+
+        .criteria-card p {
+            font-size: 12px;
+            color: #475569;
+            line-height: 1.45;
+        }
+
+        .overlap-box {
+            background: linear-gradient(135deg, #f8fbff 0%, #f3f7fc 100%);
+            border: 1px solid #cde0f5;
+            border-radius: 8px;
+            padding: 18px;
+        }
+
+        .overlap-shared-core {
+            background: #ffffff;
+            border: 2px solid #0066cc;
+            border-radius: 8px;
+            padding: 12px 16px;
+            margin-bottom: 14px;
+        }
+
+        .overlap-branches {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 14px;
+        }
+
+        .overlap-branch {
+            background: #ffffff;
+            border-radius: 8px;
+            padding: 12px 16px;
+            border: 1px solid #e0e0e0;
+        }
+
+        .overlap-branch.biochem-branch { border-top: 4px solid #8e44ad; }
+        .overlap-branch.env-branch { border-top: 4px solid #0e7490; }
+
+        .takeaways-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 14px;
+        }
+
+        .takeaway-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 14px 16px;
+            border-left: 4px solid #0066cc;
+        }
+
+        .takeaway-card.biochem { border-left-color: #8e44ad; }
+        .takeaway-card.env_eng { border-left-color: #0e7490; }
+
+        .four-year-columns {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 20px;
+        }
+
+        .four-year-columns.single-col {
+            grid-template-columns: 1fr;
+        }
+
+        .four-year-track-panel {
+            background: #fafafa;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 16px;
+        }
+
+        .four-year-track-panel.biochem { border-top: 4px solid #8e44ad; }
+        .four-year-track-panel.env_eng { border-top: 4px solid #0e7490; }
+
+        .year-cards-stack {
+            display: grid;
+            gap: 10px;
+        }
+
+        .four-year-columns.single-col .year-cards-stack {
+            grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+        }
+
+        .year-step-card {
+            background: #ffffff;
+            border: 1px solid #e5e7eb;
+            border-radius: 6px;
+            padding: 12px 14px;
+        }
+
+        .year-step-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 8px;
+            margin-bottom: 6px;
+            flex-wrap: wrap;
+        }
+
+        .year-step-title {
+            font-size: 13px;
+            font-weight: 700;
+            color: #1a1a1a;
+        }
+
+        .year-step-theme {
+            font-size: 11px;
+            font-weight: 600;
+            padding: 2px 8px;
+            border-radius: 12px;
+            background: #f1f5f9;
+            color: #334155;
+        }
+
+        .year-class-list {
+            margin: 6px 0 8px 18px;
+            font-size: 13px;
+            color: #333;
+        }
+
+        .year-class-list li {
+            margin-bottom: 2px;
+        }
+
+        .year-milestone {
+            font-size: 12px;
+            color: #475569;
+            background: #f8fafc;
+            border-radius: 4px;
+            padding: 6px 8px;
+            border-left: 3px solid #94a3b8;
+        }
+
+        .career-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-size: 13px;
+        }
+
+        .career-table th,
+        .career-table td {
+            padding: 10px 12px;
+            text-align: left;
+            border-bottom: 1px solid #e5e7eb;
+            vertical-align: top;
+        }
+
+        .career-table th {
+            background: #f8fafc;
+            font-weight: 700;
+            color: #334155;
+            font-size: 12px;
+            text-transform: uppercase;
+            letter-spacing: 0.4px;
+        }
+
+        .career-pill {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 700;
+            padding: 2px 8px;
+            border-radius: 12px;
+            white-space: nowrap;
+        }
+
+        .pill-biochem { background: #f3e8ff; color: #6b21a8; border: 1px solid #e9d5ff; }
+        .pill-env { background: #e0f2fe; color: #0e7490; border: 1px solid #bae6fd; }
+        .pill-both { background: #e6f0ff; color: #0052a3; border: 1px solid #bfdbfe; }
+        .pill-green { background: #e6f4ea; color: #137333; border: 1px solid #ceead6; }
+        .pill-amber { background: #fef7e0; color: #b06000; border: 1px solid #feefc3; }
+        .pill-red { background: #fce8e6; color: #c5221f; border: 1px solid #fad2cf; }
+
+        .career-filter-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 12px;
+            flex-wrap: wrap;
+            margin-bottom: 14px;
+        }
+
+        .career-search-input {
+            padding: 8px 12px;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            font-size: 13px;
+            min-width: 240px;
+            flex: 1;
+            max-width: 340px;
+        }
+
+        .filter-chip-group {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+        }
+
+        .filter-chip {
+            border: 1px solid #d1d5db;
+            background: #ffffff;
+            color: #374151;
+            font-size: 12px;
+            font-weight: 600;
+            padding: 6px 11px;
+            border-radius: 16px;
+            cursor: pointer;
+            transition: all 0.15s;
+        }
+
+        .filter-chip:hover {
+            border-color: #0066cc;
+            color: #0066cc;
+        }
+
+        .filter-chip.active {
+            background: #0066cc;
+            border-color: #0066cc;
+            color: #ffffff;
+        }
+
+        .career-cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+            gap: 16px;
+        }
+
+        .career-card {
+            background: #ffffff;
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            padding: 16px;
+            cursor: pointer;
+            transition: transform 0.15s, box-shadow 0.15s, border-color 0.15s;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            border-top: 4px solid #0066cc;
+        }
+
+        .career-card.track-biochem { border-top-color: #8e44ad; }
+        .career-card.track-env_eng { border-top-color: #0e7490; }
+        .career-card.track-both { border-top-color: #0066cc; }
+
+        .career-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 16px rgba(0,0,0,0.08);
+        }
+
+        .career-card.selected-card {
+            outline: 2px solid #0066cc;
+            background: #fafcff;
+        }
+
+        .career-card-pay {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 6px;
+            background: #f8fafc;
+            border-radius: 6px;
+            padding: 8px;
+            text-align: center;
+        }
+
+        .pay-tier-label {
+            font-size: 10px;
+            text-transform: uppercase;
+            color: #64748b;
+            font-weight: 600;
+        }
+
+        .pay-tier-val {
+            font-size: 13px;
+            font-weight: 700;
+            color: #0f172a;
+        }
+
+        .pay-chart-wrapper {
+            position: relative;
+            width: 100%;
+            min-height: 360px;
+        }
+
+        .employer-hubs-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 14px;
+            margin-top: 14px;
+        }
+
+        .employer-hub-card {
+            background: #f8fafc;
+            border: 1px solid #e2e8f0;
+            border-radius: 8px;
+            padding: 14px;
+        }
+
+        .employer-tags {
+            display: flex;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-top: 8px;
+        }
+
+        .employer-tag {
+            background: #ffffff;
+            border: 1px solid #cbd5e1;
+            border-radius: 4px;
+            padding: 3px 8px;
+            font-size: 12px;
+            color: #334155;
+            font-weight: 500;
+        }
+
+        .collapsible-toggle-btn {
+            width: 100%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            background: #f8fafc;
+            border: 1px solid #cbd5e1;
+            border-radius: 8px;
+            padding: 14px 18px;
+            cursor: pointer;
+            font-size: 15px;
+            font-weight: 700;
+            color: #1e293b;
+            transition: background 0.15s;
+        }
+
+        .collapsible-toggle-btn:hover {
+            background: #f1f5f9;
+        }
+
+        @media (max-width: 900px) {
+            .overlap-branches,
+            .four-year-columns {
+                grid-template-columns: 1fr;
+            }
+            .career-sticky-bar {
+                position: static;
+            }
+        }
     </style>
 </head>
 <body>
@@ -730,6 +1193,7 @@
                 <div class="tabs">
                     <div class="tab active" data-tab="comparison">School Comparison</div>
                     <div class="tab" data-tab="profile">School Profile</div>
+                    <div class="tab" data-tab="careers">Career & Major Guide</div>
                 </div>
             </div>
 
@@ -1075,6 +1539,127 @@
                         Select a school to load its profile.
                     </div>
                 </div>
+
+                <!-- TAB 3: Career & Major Guide -->
+                <div class="tab-content" id="careers">
+                    <div class="career-container" id="careerDashboard">
+                        <!-- Sticky Track Switcher & Jump Nav -->
+                        <div class="career-sticky-bar">
+                            <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
+                                <span style="font-size: 13px; font-weight: 700; color: #334155;">Focus View:</span>
+                                <div class="track-toggle-group" id="careerTrackToggle">
+                                    <button type="button" class="track-toggle-btn active" data-track="both" onclick="setCareerTrackFilter('both')">
+                                        <i class="fas fa-columns"></i> Compare Both
+                                    </button>
+                                    <button type="button" class="track-toggle-btn" data-track="biochem" onclick="setCareerTrackFilter('biochem')">
+                                        <i class="fas fa-dna"></i> Biochem
+                                    </button>
+                                    <button type="button" class="track-toggle-btn" data-track="env_eng" onclick="setCareerTrackFilter('env_eng')">
+                                        <i class="fas fa-leaf"></i> Env. Engineering
+                                    </button>
+                                </div>
+                            </div>
+                            <div class="career-jump-nav">
+                                <a class="jump-pill" href="#careerOverviewSection">At a Glance</a>
+                                <a class="jump-pill" href="#careerClassesSection">4-Year Classes</a>
+                                <a class="jump-pill" href="#careerPaySection">Pay &amp; San Diego Jobs</a>
+                                <a class="jump-pill" href="#careerExplorerSection">Career Options</a>
+                                <a class="jump-pill" href="#careerSchoolFitSection">School Fit</a>
+                                <a class="jump-pill" href="#careerFastTrackSection">2-Yr Fast-Tracks</a>
+                            </div>
+                        </div>
+
+                        <!-- Section 1: TL;DR & Freshman Overlap -->
+                        <div class="profile-section" id="careerOverviewSection">
+                            <div class="profile-section-title">
+                                <i class="fas fa-compass"></i> Biochem vs. Env. Engineering at a Glance
+                            </div>
+                            <div class="takeaways-grid" id="careerTldrGrid" style="margin-bottom: 18px;"></div>
+                            <div class="overlap-box" id="careerOverlapBox"></div>
+                        </div>
+
+                        <!-- Section 2: General 4-Year Classes & Key Differences -->
+                        <div class="profile-section" id="careerClassesSection">
+                            <div class="profile-section-title">
+                                <i class="fas fa-graduation-cap"></i> What 4-Year Classes Look Like &amp; Key Trade-Offs
+                            </div>
+                            <div class="four-year-columns" id="careerFourYearGrid" style="margin-bottom: 20px;"></div>
+                            <div class="table-responsive">
+                                <table class="career-table" id="careerKeyDiffTable"></table>
+                            </div>
+                        </div>
+
+                        <!-- Section 3: Pay Scales & San Diego Employers -->
+                        <div class="profile-section" id="careerPaySection">
+                            <div class="profile-section-title" style="justify-content: space-between; flex-wrap: wrap;">
+                                <span><i class="fas fa-dollar-sign"></i> SoCal Pay Scales &amp; San Diego Employers</span>
+                                <div style="display: flex; gap: 10px; align-items: center; flex-wrap: wrap;">
+                                    <label style="font-size: 12px; font-weight: 600; color: #334155; display: inline-flex; align-items: center; gap: 6px; cursor: pointer;">
+                                        <input type="checkbox" id="toggleMedSchoolInChart" onchange="renderCareerPayChart()" style="cursor: pointer;">
+                                        Include 8-yr M.D./Derm Benchmark ($430k–$750k)
+                                    </label>
+                                    <select id="payChartSortSelect" onchange="renderCareerPayChart()" style="padding: 5px 10px; border: 1px solid #cbd5e1; border-radius: 6px; font-size: 12px; font-weight: 600; background: #fff;">
+                                        <option value="senior">Sort by Senior Peak Pay</option>
+                                        <option value="mid">Sort by Mid-Career Pay</option>
+                                        <option value="entry">Sort by Starting Entry Pay</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="pay-chart-wrapper" id="careerPayChartWrapper" style="margin-bottom: 20px;">
+                                <canvas id="careerPayChart"></canvas>
+                            </div>
+
+                            <h3 style="font-size: 15px; color: #0066cc; margin-bottom: 6px;"><i class="fas fa-building"></i> Major San Diego Employers</h3>
+                            <div class="employer-hubs-grid" id="careerEmployerHubs"></div>
+                        </div>
+
+                        <!-- Section 4: Focused Career Options (Click for Deep Dive) -->
+                        <div class="profile-section" id="careerExplorerSection">
+                            <div class="profile-section-title" style="justify-content: space-between; flex-wrap: wrap;">
+                                <span><i class="fas fa-briefcase"></i> Core Career Options (Click Any Card for Details)</span>
+                                <div class="filter-chip-group" id="careerSubFilterGroup">
+                                    <button type="button" class="filter-chip active" data-subfilter="all" onclick="setCareerSubFilter('all')">All</button>
+                                    <button type="button" class="filter-chip" data-subfilter="terminal_bs" onclick="setCareerSubFilter('terminal_bs')">0 Yrs Grad ($0 Debt)</button>
+                                    <button type="button" class="filter-chip" data-subfilter="grad_clinical" onclick="setCareerSubFilter('grad_clinical')">Grad / Clinical School</button>
+                                </div>
+                            </div>
+
+                            <div class="detail-drawer" id="careerDetailDrawer">
+                                <h4 id="careerDetailTitle"><span>Career Profile</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeCareerDetail()"></i></h4>
+                                <div id="careerDetailBody"></div>
+                            </div>
+
+                            <div class="career-cards-grid" id="careerCardsGrid"></div>
+                        </div>
+
+                        <!-- Section 5: School-to-Career Fit -->
+                        <div class="profile-section" id="careerSchoolFitSection">
+                            <div class="profile-section-title">
+                                <i class="fas fa-university"></i> Your 7 Target Schools: Biochem vs. Env. Engineering Fit
+                            </div>
+                            <div class="table-responsive">
+                                <table class="career-table" id="careerSchoolFitTable"></table>
+                            </div>
+                        </div>
+
+                        <!-- Section 6: Collapsible 2-Year Fast-Track Alternatives -->
+                        <div class="profile-section" id="careerFastTrackSection">
+                            <button type="button" class="collapsible-toggle-btn" onclick="toggleFastTrackSection()">
+                                <span><i class="fas fa-bolt" style="color: #e67e22; margin-right: 8px;"></i> Optional: 2-Year Fast-Track Clinical &amp; Biotech Backups (with CA Prerequisites)</span>
+                                <span id="fastTrackToggleLabel" style="font-size: 12px; color: #0066cc; font-weight: 600;">Show Options <i class="fas fa-chevron-down"></i></span>
+                            </button>
+                            <div id="fastTrackContent" style="display: none; margin-top: 16px;">
+                                <div class="cost-note-banner" style="margin-bottom: 14px;">
+                                    <i class="fas fa-exclamation-triangle" style="color: #0066cc;"></i>
+                                    <span><strong>Prerequisite Reality Check:</strong> Most California "2-year" clinical programs require <strong>1–1.5 years of lab sciences</strong> (Anatomy, Physiology, Microbiology, Chemistry) <em>or</em> a prior Radiologic Tech A.S. before clinical cohorts begin—plus waitlists/lotteries. Only MiraCosta's Biomanufacturing cert/A.S. allows near-immediate entry.</span>
+                                </div>
+                                <div class="table-responsive">
+                                    <table class="career-table" id="careerFastTrackTable"></table>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
             </div>
         </div>
     </div>
@@ -1086,6 +1671,14 @@
 
     <script>
         const jsonUrl = "college_data.json";
+        const careerJsonUrl = "career_data.json";
+
+        let careerData = null;
+        let activeCareerTrack = 'both';
+        let activeCareerSubFilter = 'all';
+        let activeCareerId = null;
+        let careerPayChartInstance = null;
+        let isFastTrackExpanded = false;
 
         let schools = [];
         let metricsList = [];
@@ -2055,6 +2648,9 @@
                     document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
                     this.classList.add('active');
                     document.getElementById(this.dataset.tab).classList.add('active');
+                    if (this.dataset.tab === 'careers' && careerData) {
+                        setTimeout(renderCareerPayChart, 40);
+                    }
                 });
             });
 
@@ -2093,7 +2689,495 @@
             });
         }
 
-        window.addEventListener('load', loadJSONData);
+        function escapeHtml(str) {
+            return String(str ?? '')
+                .replace(/&/g, '&amp;')
+                .replace(/</g, '&lt;')
+                .replace(/>/g, '&gt;')
+                .replace(/"/g, '&quot;')
+                .replace(/'/g, '&#39;');
+        }
+
+        function matchesCareerTrack(itemTrack) {
+            if (activeCareerTrack === 'both') return true;
+            return itemTrack === activeCareerTrack || itemTrack === 'both';
+        }
+
+        function trackLabelBadge(track) {
+            if (track === 'biochem') return '<span class="career-pill pill-biochem">Biochem / Healthcare</span>';
+            if (track === 'env_eng') return '<span class="career-pill pill-env">Env. Engineering &amp; Water</span>';
+            return '<span class="career-pill pill-both">Both / Crossover</span>';
+        }
+
+        function difficultyPill(level) {
+            const val = String(level || '').toLowerCase();
+            if (val.includes('extreme')) return `<span class="career-pill pill-red">${escapeHtml(level)}</span>`;
+            if (val.includes('very high') || val === 'high') return `<span class="career-pill pill-amber">${escapeHtml(level)}</span>`;
+            return `<span class="career-pill pill-green">${escapeHtml(level)}</span>`;
+        }
+
+        function aiPill(rating) {
+            const val = String(rating || '').toLowerCase();
+            if (val.includes('maximum') || val.includes('very high')) return `<span class="career-pill pill-green"><i class="fas fa-shield-alt"></i> ${escapeHtml(rating)}</span>`;
+            return `<span class="career-pill pill-both"><i class="fas fa-shield-alt"></i> ${escapeHtml(rating)}</span>`;
+        }
+
+        async function loadCareerData() {
+            try {
+                const resp = await fetch(careerJsonUrl);
+                if (!resp.ok) throw new Error(`HTTP error ${resp.status}`);
+                careerData = await resp.json();
+                renderCareerGuide();
+            } catch (err) {
+                console.error('Error loading career_data.json:', err);
+                const dash = document.getElementById('careerDashboard');
+                if (dash) {
+                    dash.innerHTML = `<div style="color: #c5221f; font-weight: 600; padding: 20px;">Could not load career_data.json: ${escapeHtml(err.message)}</div>`;
+                }
+            }
+        }
+
+        function setCareerTrackFilter(track) {
+            activeCareerTrack = track;
+            document.querySelectorAll('#careerTrackToggle .track-toggle-btn').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.track === track);
+            });
+            closeCareerDetail();
+            renderCareerGuide();
+        }
+
+        function setCareerSubFilter(sub) {
+            activeCareerSubFilter = sub;
+            document.querySelectorAll('#careerSubFilterGroup .filter-chip').forEach(btn => {
+                btn.classList.toggle('active', btn.dataset.subfilter === sub);
+            });
+            renderCareerExplorer();
+        }
+
+        function renderCareerGuide() {
+            if (!careerData) return;
+            renderCareerOverview();
+            renderCareerClasses();
+            renderCareerPaySection();
+            renderCareerExplorer();
+            renderCareerSchoolFit();
+            renderCareerFastTrack();
+        }
+
+        function renderCareerOverview() {
+            const tldrEl = document.getElementById('careerTldrGrid');
+            if (tldrEl) {
+                const cards = (careerData.tldr_cards || []).filter(c => matchesCareerTrack(c.track));
+                tldrEl.innerHTML = cards.map(c => `
+                    <div class="takeaway-card ${escapeHtml(c.track)}" style="padding: 16px 18px;">
+                        <div style="display: flex; justify-content: space-between; align-items: center; gap: 8px; flex-wrap: wrap; margin-bottom: 6px;">
+                            <span style="font-size: 16px; font-weight: 700; color: #0f172a;">${escapeHtml(c.title)}</span>
+                            ${trackLabelBadge(c.track)}
+                        </div>
+                        <div style="font-size: 12px; font-weight: 600; color: #0066cc; margin-bottom: 8px;">${escapeHtml(c.tagline)}</div>
+                        <ul class="year-class-list" style="margin-bottom: 0;">
+                            ${(c.bullets || []).map(b => `<li>${b}</li>`).join('')}
+                        </ul>
+                    </div>
+                `).join('');
+            }
+
+            const overlapEl = document.getElementById('careerOverlapBox');
+            const ov = careerData.freshman_overlap;
+            if (overlapEl && ov) {
+                const showBio = activeCareerTrack === 'both' || activeCareerTrack === 'biochem';
+                const showEnv = activeCareerTrack === 'both' || activeCareerTrack === 'env_eng';
+                overlapEl.innerHTML = `
+                    <div style="font-size: 15px; font-weight: 700; color: #0066cc; margin-bottom: 4px;">
+                        <i class="fas fa-code-branch"></i> ${escapeHtml(ov.headline)}
+                    </div>
+                    <p style="font-size: 13px; color: #334155; margin-bottom: 12px;">${escapeHtml(ov.summary)}</p>
+                    <div class="overlap-shared-core">
+                        <div style="font-size: 12px; font-weight: 700; color: #0066cc; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 6px;">
+                            Shared Year 1 Core (Keeps Both Doors Open)
+                        </div>
+                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+                            ${(ov.shared_year_1 || []).map(c => `<span class="career-pill pill-both">${escapeHtml(c)}</span>`).join('')}
+                        </div>
+                    </div>
+                    <div class="overlap-branches" style="grid-template-columns: ${showBio && showEnv ? 'repeat(2, 1fr)' : '1fr'};">
+                        ${showBio ? `
+                        <div class="overlap-branch biochem-branch">
+                            <div style="font-size: 13px; font-weight: 700; color: #6b21a8; margin-bottom: 6px;"><i class="fas fa-dna"></i> Year 2 Fork → Biochemistry</div>
+                            <ul class="year-class-list" style="margin-bottom: 0;">${(ov.biochem_year_2_pivot || []).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
+                        </div>` : ''}
+                        ${showEnv ? `
+                        <div class="overlap-branch env-branch">
+                            <div style="font-size: 13px; font-weight: 700; color: #0e7490; margin-bottom: 6px;"><i class="fas fa-leaf"></i> Year 2 Fork → Env. Engineering</div>
+                            <ul class="year-class-list" style="margin-bottom: 0;">${(ov.env_eng_year_2_pivot || []).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
+                        </div>` : ''}
+                    </div>
+                `;
+            }
+        }
+
+        function renderCareerClasses() {
+            const grid = document.getElementById('careerFourYearGrid');
+            const plans = careerData.four_year_plans || {};
+            if (grid) {
+                const showBio = activeCareerTrack === 'both' || activeCareerTrack === 'biochem';
+                const showEnv = activeCareerTrack === 'both' || activeCareerTrack === 'env_eng';
+                grid.classList.toggle('single-col', !(showBio && showEnv));
+
+                let html = '';
+                if (showBio && plans.biochem) {
+                    html += `
+                        <div class="four-year-track-panel biochem">
+                            <h3 style="font-size: 15px; color: #6b21a8; margin-bottom: 12px;"><i class="fas fa-dna"></i> Biochemistry (B.S.) — Typical 4-Year Classes</h3>
+                            <div class="year-cards-stack">
+                                ${plans.biochem.map(y => `
+                                    <div class="year-step-card">
+                                        <div class="year-step-header">
+                                            <span class="year-step-title">${escapeHtml(y.year)}</span>
+                                            <span class="year-step-theme">${escapeHtml(y.theme)}</span>
+                                        </div>
+                                        <ul class="year-class-list">${y.classes.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+                                        <div class="year-milestone"><strong>Milestone:</strong> ${escapeHtml(y.milestone)}</div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                }
+                if (showEnv && plans.env_eng) {
+                    html += `
+                        <div class="four-year-track-panel env_eng">
+                            <h3 style="font-size: 15px; color: #0e7490; margin-bottom: 12px;"><i class="fas fa-leaf"></i> Environmental Engineering (B.S.) — Typical 4-Year Classes</h3>
+                            <div class="year-cards-stack">
+                                ${plans.env_eng.map(y => `
+                                    <div class="year-step-card">
+                                        <div class="year-step-header">
+                                            <span class="year-step-title">${escapeHtml(y.year)}</span>
+                                            <span class="year-step-theme">${escapeHtml(y.theme)}</span>
+                                        </div>
+                                        <ul class="year-class-list">${y.classes.map(c => `<li>${escapeHtml(c)}</li>`).join('')}</ul>
+                                        <div class="year-milestone"><strong>Milestone:</strong> ${escapeHtml(y.milestone)}</div>
+                                    </div>
+                                `).join('')}
+                            </div>
+                        </div>
+                    `;
+                }
+                grid.innerHTML = html;
+            }
+
+            const diffTable = document.getElementById('careerKeyDiffTable');
+            if (diffTable) {
+                const showBio = activeCareerTrack === 'both' || activeCareerTrack === 'biochem';
+                const showEnv = activeCareerTrack === 'both' || activeCareerTrack === 'env_eng';
+                let tHtml = `<thead><tr><th style="width: 22%;">Key Trade-Off</th>`;
+                if (showBio) tHtml += `<th><span style="color: #6b21a8;">Biochemistry &amp; Pre-Health</span></th>`;
+                if (showEnv) tHtml += `<th><span style="color: #0e7490;">Environmental Engineering</span></th>`;
+                tHtml += `</tr></thead><tbody>`;
+                (careerData.key_differences || []).forEach(row => {
+                    tHtml += `<tr><td><strong>${escapeHtml(row.dimension)}</strong></td>`;
+                    if (showBio) tHtml += `<td>${escapeHtml(row.biochem)}</td>`;
+                    if (showEnv) tHtml += `<td>${escapeHtml(row.env_eng)}</td>`;
+                    tHtml += `</tr>`;
+                });
+                tHtml += `</tbody>`;
+                diffTable.innerHTML = tHtml;
+            }
+        }
+
+        function renderCareerPaySection() {
+            renderCareerPayChart();
+
+            const hubsEl = document.getElementById('careerEmployerHubs');
+            if (hubsEl) {
+                const hubs = (careerData.san_diego_employer_hubs || []).filter(h => matchesCareerTrack(h.track));
+                hubsEl.innerHTML = hubs.map(h => `
+                    <div class="employer-hub-card">
+                        <div style="margin-bottom: 6px;">${trackLabelBadge(h.track)}</div>
+                        <div style="font-size: 14px; font-weight: 700; color: #0f172a;">${escapeHtml(h.sector)}</div>
+                        <div style="font-size: 12px; color: #64748b; margin-top: 2px;"><i class="fas fa-map-pin"></i> ${escapeHtml(h.corridor)}</div>
+                        <div class="employer-tags">
+                            ${(h.employers || []).map(emp => `<span class="employer-tag">${escapeHtml(emp)}</span>`).join('')}
+                        </div>
+                    </div>
+                `).join('');
+            }
+        }
+
+        function renderCareerPayChart() {
+            const canvas = document.getElementById('careerPayChart');
+            const wrapper = document.getElementById('careerPayChartWrapper');
+            if (!canvas || !careerData) return;
+
+            const includeMed = document.getElementById('toggleMedSchoolInChart')?.checked;
+            const sortBy = document.getElementById('payChartSortSelect')?.value || 'senior';
+
+            let list = (careerData.pathways || []).filter(p => matchesCareerTrack(p.track));
+            if (!includeMed) {
+                list = list.filter(p => p.id !== 'dermatologist_md');
+            }
+
+            const midVal = (min, max) => Math.round((Number(min) + Number(max)) / 2);
+            list = [...list].sort((a, b) => {
+                if (sortBy === 'entry') return midVal(b.pay.entry_min, b.pay.entry_max) - midVal(a.pay.entry_min, a.pay.entry_max);
+                if (sortBy === 'mid') return midVal(b.pay.mid_min, b.pay.mid_max) - midVal(a.pay.mid_min, a.pay.mid_max);
+                return midVal(b.pay.senior_min, b.pay.senior_max) - midVal(a.pay.senior_min, a.pay.senior_max);
+            });
+
+            if (wrapper) {
+                wrapper.style.height = `${Math.max(260, list.length * 42 + 60)}px`;
+            }
+
+            if (careerPayChartInstance) {
+                careerPayChartInstance.destroy();
+            }
+
+            const labels = list.map(p => p.title.length > 38 ? p.title.slice(0, 36) + '…' : p.title);
+            const entryData = list.map(p => midVal(p.pay.entry_min, p.pay.entry_max));
+            const midData = list.map(p => midVal(p.pay.mid_min, p.pay.mid_max));
+            const seniorData = list.map(p => midVal(p.pay.senior_min, p.pay.senior_max));
+
+            careerPayChartInstance = new Chart(canvas, {
+                type: 'bar',
+                data: {
+                    labels: labels,
+                    datasets: [
+                        { label: 'Entry ($k)', data: entryData, backgroundColor: '#93c5fd', borderRadius: 4 },
+                        { label: 'Mid-Career ($k)', data: midData, backgroundColor: '#2563eb', borderRadius: 4 },
+                        { label: 'Senior ($k)', data: seniorData, backgroundColor: '#0f766e', borderRadius: 4 }
+                    ]
+                },
+                options: {
+                    indexAxis: 'y',
+                    responsive: true,
+                    maintainAspectRatio: false,
+                    scales: {
+                        x: {
+                            beginAtZero: true,
+                            ticks: { callback: val => `$${val}k` },
+                            grid: { color: '#f1f5f9' }
+                        },
+                        y: {
+                            ticks: { font: { size: 11, family: 'Inter' } },
+                            grid: { display: false }
+                        }
+                    },
+                    plugins: {
+                        legend: { position: 'top' },
+                        tooltip: {
+                            callbacks: {
+                                label: ctx => `${ctx.dataset.label}: ~$${ctx.parsed.x}k/yr`
+                            }
+                        }
+                    }
+                }
+            });
+        }
+
+        function renderCareerExplorer() {
+            const grid = document.getElementById('careerCardsGrid');
+            if (!grid || !careerData) return;
+
+            const list = (careerData.pathways || []).filter(p => {
+                if (!matchesCareerTrack(p.track)) return false;
+
+                if (activeCareerSubFilter === 'terminal_bs') {
+                    if (!p.post_bs_years.startsWith('0 yrs')) return false;
+                } else if (activeCareerSubFilter === 'grad_clinical') {
+                    if (p.post_bs_years.startsWith('0 yrs')) return false;
+                }
+                return true;
+            });
+
+            if (list.length === 0) {
+                grid.innerHTML = `<div style="grid-column: 1 / -1; text-align: center; padding: 30px; color: #64748b;">No pathways match this filter.</div>`;
+                return;
+            }
+
+            grid.innerHTML = list.map(p => `
+                <div class="career-card track-${escapeHtml(p.track)} ${activeCareerId === p.id ? 'selected-card' : ''}" onclick="openCareerDetail('${escapeHtml(p.id)}')">
+                    <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; flex-wrap: wrap;">
+                        ${trackLabelBadge(p.track)}
+                        ${p.spotlight ? '<span class="career-pill pill-amber"><i class="fas fa-star"></i> Lifestyle Spotlight</span>' : ''}
+                    </div>
+                    <div>
+                        <div style="font-size: 15px; font-weight: 700; color: #0f172a;">${escapeHtml(p.title)}</div>
+                        <div style="font-size: 12px; color: #64748b; margin-top: 2px;">${escapeHtml(p.undergrad_major)}</div>
+                    </div>
+                    <div class="career-card-pay">
+                        <div>
+                            <div class="pay-tier-label">Entry</div>
+                            <div class="pay-tier-val">$${p.pay.entry_min}k–$${p.pay.entry_max}k</div>
+                        </div>
+                        <div>
+                            <div class="pay-tier-label">Mid</div>
+                            <div class="pay-tier-val">$${p.pay.mid_min}k–$${p.pay.mid_max}k</div>
+                        </div>
+                        <div>
+                            <div class="pay-tier-label">Senior</div>
+                            <div class="pay-tier-val" style="color: #0e7490;">$${p.pay.senior_min}k–$${p.pay.senior_max}k+</div>
+                        </div>
+                    </div>
+                    <div style="font-size: 12px; color: #334155; line-height: 1.4;">${escapeHtml(p.summary)}</div>
+                    <div style="display: flex; gap: 6px; flex-wrap: wrap; margin-top: auto; padding-top: 6px; border-top: 1px solid #f1f5f9;">
+                        <span class="career-pill pill-both">${escapeHtml(p.post_bs_years)}</span>
+                        ${aiPill(p.ai_resilience)}
+                    </div>
+                </div>
+            `).join('');
+        }
+
+        function openCareerDetail(pathwayId) {
+            if (!careerData) return;
+            const p = (careerData.pathways || []).find(item => item.id === pathwayId);
+            if (!p) return;
+
+            activeCareerId = pathwayId;
+            renderCareerExplorer();
+
+            const drawer = document.getElementById('careerDetailDrawer');
+            const titleEl = document.getElementById('careerDetailTitle');
+            const bodyEl = document.getElementById('careerDetailBody');
+            if (!drawer || !titleEl || !bodyEl) return;
+
+            titleEl.innerHTML = `
+                <span><i class="fas fa-briefcase" style="margin-right: 8px;"></i>${escapeHtml(p.title)}</span>
+                <i class="fas fa-times" style="cursor: pointer;" onclick="closeCareerDetail()"></i>
+            `;
+
+            bodyEl.innerHTML = `
+                <div style="display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 12px;">
+                    ${trackLabelBadge(p.track)}
+                    <span class="career-pill pill-both"><i class="fas fa-clock"></i> Post-B.S.: ${escapeHtml(p.post_bs_years)}</span>
+                    <span class="career-pill pill-amber"><i class="fas fa-coins"></i> Grad Cost: ${escapeHtml(p.grad_cost)}</span>
+                    <span class="career-pill pill-both"><i class="fas fa-id-card"></i> ${escapeHtml(p.licensing)}</span>
+                    ${aiPill(p.ai_resilience)}
+                </div>
+
+                <p style="font-size: 14px; color: #1e293b; margin-bottom: 14px;">${escapeHtml(p.summary)}</p>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; margin-bottom: 14px;">
+                    <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px;">
+                        <div style="font-size: 12px; font-weight: 700; color: #0066cc; text-transform: uppercase; margin-bottom: 6px;">Post-B.S. Licensing &amp; Timeline</div>
+                        <ul class="year-class-list" style="margin-bottom: 0;">
+                            ${(p.timeline || []).map(step => `<li>${escapeHtml(step)}</li>`).join('')}
+                        </ul>
+                    </div>
+                    <div style="background: #f8fafc; border: 1px solid #e2e8f0; border-radius: 6px; padding: 12px;">
+                        <div style="font-size: 12px; font-weight: 700; color: #0066cc; text-transform: uppercase; margin-bottom: 6px;">Day-in-the-Life &amp; Progression</div>
+                        <p style="font-size: 12px; margin-bottom: 6px;"><strong>Setting:</strong> ${escapeHtml(p.work_setting)}</p>
+                        <p style="font-size: 12px; margin-bottom: 4px;"><strong>Years 1–3:</strong> ${escapeHtml(p.daily_life?.years_1_3)}</p>
+                        <p style="font-size: 12px; margin-bottom: 4px;"><strong>Years 4–7:</strong> ${escapeHtml(p.daily_life?.years_4_7)}</p>
+                        <p style="font-size: 12px;"><strong>Years 8+:</strong> ${escapeHtml(p.daily_life?.years_8_plus)}</p>
+                    </div>
+                </div>
+
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-bottom: 12px;">
+                    <div style="background: #f4f9f4; border: 1px solid #ceead6; border-radius: 6px; padding: 10px 12px; font-size: 13px;">
+                        <strong style="color: #137333;"><i class="fas fa-check-circle"></i> Love It If:</strong><br>${escapeHtml(p.fit_test?.love_if)}
+                    </div>
+                    <div style="background: #fdf2f2; border: 1px solid #fad2cf; border-radius: 6px; padding: 10px 12px; font-size: 13px;">
+                        <strong style="color: #c5221f;"><i class="fas fa-times-circle"></i> Skip It If:</strong><br>${escapeHtml(p.fit_test?.skip_if)}
+                    </div>
+                </div>
+
+                <div style="font-size: 12px; color: #334155;">
+                    <strong>Key San Diego / SoCal Employers:</strong>
+                    <div class="employer-tags">
+                        ${(p.san_diego_employers || []).map(emp => `<span class="employer-tag">${escapeHtml(emp)}</span>`).join('')}
+                    </div>
+                </div>
+            `;
+
+            drawer.classList.add('open');
+            drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
+        }
+
+        function closeCareerDetail() {
+            const drawer = document.getElementById('careerDetailDrawer');
+            if (drawer) drawer.classList.remove('open');
+            activeCareerId = null;
+            document.querySelectorAll('.career-card').forEach(c => c.classList.remove('selected-card'));
+        }
+
+        function renderCareerSchoolFit() {
+            const table = document.getElementById('careerSchoolFitTable');
+            if (!table || !careerData) return;
+
+            const showBio = activeCareerTrack === 'both' || activeCareerTrack === 'biochem';
+            const showEnv = activeCareerTrack === 'both' || activeCareerTrack === 'env_eng';
+
+            let html = `<thead><tr><th>School</th>`;
+            if (showEnv) html += `<th><span style="color: #0e7490;">Env. Engineering &amp; Water Fit</span></th>`;
+            if (showBio) html += `<th><span style="color: #6b21a8;">Biochem, Biotech &amp; Clinical Fit</span></th>`;
+            html += `<th>Best Career Matches</th></tr></thead><tbody>`;
+
+            (careerData.school_career_alignment || []).forEach(s => {
+                html += `<tr>
+                    <td style="white-space: nowrap;">
+                        <strong>${escapeHtml(s.school)}</strong><br>
+                        <span style="font-size: 12px; color: #64748b;">${escapeHtml(s.official_name)}</span><br>
+                        <button type="button" class="action-btn" style="font-size: 11px; padding: 3px 8px; margin-top: 6px;" onclick="switchToProfileTab('${escapeHtml(s.school)}')">
+                            <i class="fas fa-external-link-alt"></i> Profile
+                        </button>
+                    </td>`;
+                if (showEnv) html += `<td>${escapeHtml(s.env_strengths)}</td>`;
+                if (showBio) html += `<td>${escapeHtml(s.biochem_strengths)}</td>`;
+                html += `<td><div class="employer-tags" style="margin-top:0;">${(s.best_careers || []).map(c => `<span class="employer-tag">${escapeHtml(c)}</span>`).join('')}</div></td></tr>`;
+            });
+            html += `</tbody>`;
+            table.innerHTML = html;
+        }
+
+        function renderCareerFastTrack() {
+            const table = document.getElementById('careerFastTrackTable');
+            if (!table || !careerData) return;
+
+            table.innerHTML = `
+                <thead>
+                    <tr>
+                        <th>Career Pathway</th>
+                        <th>Credential &amp; Total Time/Cost</th>
+                        <th>SoCal Pay (Entry → Mid → Senior)</th>
+                        <th>California / San Diego Prerequisites</th>
+                        <th>Daily Vibe &amp; AI Insulation</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    ${(careerData.fast_track_2yr || []).map(item => `
+                        <tr>
+                            <td><strong>${escapeHtml(item.title)}</strong></td>
+                            <td>
+                                <strong>${escapeHtml(item.credential)}</strong><br>
+                                <span style="font-size: 12px; color: #475569;">${escapeHtml(item.cost_time)}</span>
+                            </td>
+                            <td style="white-space: nowrap;">
+                                <strong style="color: #0e7490;">${escapeHtml(item.pay_entry)} → ${escapeHtml(item.pay_mid)} → ${escapeHtml(item.pay_senior)}</strong>
+                            </td>
+                            <td>${escapeHtml(item.prerequisites)}</td>
+                            <td>${escapeHtml(item.vibe)}</td>
+                        </tr>
+                    `).join('')}
+                </tbody>
+            `;
+        }
+
+        function toggleFastTrackSection() {
+            isFastTrackExpanded = !isFastTrackExpanded;
+            const content = document.getElementById('fastTrackContent');
+            const label = document.getElementById('fastTrackToggleLabel');
+            if (content) content.style.display = isFastTrackExpanded ? 'block' : 'none';
+            if (label) {
+                label.innerHTML = isFastTrackExpanded
+                    ? 'Hide Options <i class="fas fa-chevron-up"></i>'
+                    : 'Show Options <i class="fas fa-chevron-down"></i>';
+            }
+        }
+
+        window.addEventListener('load', () => {
+            loadJSONData();
+            loadCareerData();
+        });
     </script>
 </body>
 </html>
