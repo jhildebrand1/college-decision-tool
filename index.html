@@ -58,6 +58,7 @@
             color: var(--text-secondary, #666);
             border-bottom: 3px solid transparent;
             transition: all 0.2s;
+            font-weight: 500;
         }
 
         .tab:hover {
@@ -67,6 +68,7 @@
         .tab.active {
             color: var(--text-accent, #0066cc);
             border-bottom-color: var(--text-accent, #0066cc);
+            font-weight: 600;
         }
 
         .content {
@@ -140,7 +142,7 @@
             text-align: left;
             border-bottom: 1px solid var(--border, #e0e0e0);
             border-right: 1px solid var(--border, #f0f0f0);
-            white-space: nowrap; 
+            white-space: nowrap;
             background-color: #ffffff;
             position: static !important;
         }
@@ -186,12 +188,12 @@
         }
 
         .score {
-            font-weight: 600;
+            font-weight: 700;
             padding: 4px 10px;
             border-radius: 20px;
             text-align: center;
             display: inline-block;
-            min-width: 32px;
+            min-width: 34px;
             cursor: pointer;
             font-size: 13px;
             transition: transform 0.15s ease, box-shadow 0.15s ease;
@@ -209,10 +211,10 @@
         }
 
         .score.high { background-color: #e6f4ea; color: #137333; border: 1px solid #ceead6; }
+        .score.good { background-color: #e8f0fe; color: #1967d2; border: 1px solid #d2e3fc; }
         .score.medium { background-color: #fef7e0; color: #b06000; border: 1px solid #feefc3; }
         .score.low { background-color: #fce8e6; color: #c5221f; border: 1px solid #fad2cf; }
-        .score.very-low { background-color: #fce8e6; color: #a50e0e; border: 1px solid #fad2cf; font-weight: 700; }
-        .score.good { background-color: #e8f0fe; color: #1967d2; border: 1px solid #d2e3fc; }
+        .score.very-low { background-color: #fce8e6; color: #a50e0e; border: 1px solid #fad2cf; }
 
         .detail-drawer {
             background-color: #ffffff;
@@ -278,7 +280,7 @@
             border: 1px solid var(--border, #e0e0e0);
             border-radius: 8px;
             box-shadow: 0 8px 24px rgba(0,0,0,0.15);
-            width: 240px;
+            width: 260px;
             padding: 12px;
             z-index: 100;
             margin-top: 6px;
@@ -289,7 +291,7 @@
         }
 
         .school-filter-list, .metric-filter-list {
-            max-height: 200px;
+            max-height: 220px;
             overflow-y: auto;
             margin-bottom: 10px;
             border: 1px solid var(--border, #f0f0f0);
@@ -323,18 +325,19 @@
             display: flex;
             justify-content: space-between;
             align-items: center;
-            padding: 12px;
+            padding: 12px 16px;
             margin-bottom: 8px;
             background-color: var(--surface-2, #ffffff);
             border-radius: 6px;
             border-left: 4px solid var(--border-strong, #0066cc);
+            gap: 12px;
         }
 
         .ranking-position {
             font-size: 18px;
             font-weight: 700;
             color: var(--text-accent, #0066cc);
-            width: 40px;
+            width: 36px;
         }
 
         .ranking-school {
@@ -343,12 +346,24 @@
             flex: 1;
             display: flex;
             align-items: center;
+            flex-wrap: wrap;
+            gap: 6px;
+        }
+
+        .ranking-score-group {
+            text-align: right;
         }
 
         .ranking-score {
             font-size: 18px;
             font-weight: 700;
             color: var(--text-accent, #0066cc);
+        }
+
+        .ranking-subscore {
+            font-size: 11px;
+            color: #666;
+            font-weight: 500;
         }
 
         @keyframes highlightUpdate {
@@ -378,8 +393,8 @@
         }
 
         .profile-logo {
-            max-width: 72px;
-            max-height: 72px;
+            max-width: 76px;
+            max-height: 76px;
             width: auto;
             height: auto;
             object-fit: contain;
@@ -502,7 +517,7 @@
 
         .major-selector select {
             width: 100%;
-            max-width: 400px;
+            max-width: 440px;
             padding: 10px;
             border: 1px solid var(--border, #e0e0e0);
             border-radius: 6px;
@@ -554,6 +569,20 @@
             font-weight: 500;
             line-height: 1.4;
             color: var(--text-primary, #1a1a1a);
+        }
+
+        .cost-note-banner {
+            background-color: #f0f7ff;
+            border: 1px solid #cce3ff;
+            border-left: 4px solid #0066cc;
+            border-radius: 6px;
+            padding: 12px 16px;
+            margin-bottom: 18px;
+            font-size: 13px;
+            color: #1a3a5c;
+            display: flex;
+            align-items: center;
+            gap: 10px;
         }
 
         .gpa-card-content {
@@ -617,7 +646,7 @@
         }
 
         .gpa-stats-box {
-            width: 140px;
+            width: 130px;
             display: flex;
             flex-direction: column;
             gap: 10px;
@@ -641,7 +670,7 @@
         }
 
         .gpa-stat-val {
-            font-size: 16px;
+            font-size: 18px;
             font-weight: 700;
             color: #0066cc;
         }
@@ -685,11 +714,12 @@
                         <div style="display: flex; align-items: center; gap: 6px; font-size: 13px;">
                             <label for="setAllSelect" style="font-weight: 600; white-space: nowrap;">Set All Weights:</label>
                             <select id="setAllSelect" onchange="setAllWeights(this.value)" style="padding: 6px 10px; border-radius: 6px; border: 1px solid var(--border, #e0e0e0); font-size: 13px; cursor: pointer; background: #ffffff; font-weight: 500;">
-                                <option value="" disabled selected>Select level...</option>
-                                <option value="1">Not Important (1x)</option>
-                                <option value="2">Somewhat (2x)</option>
-                                <option value="3">Very Important (3x)</option>
-                                <option value="4">Dealbreaker (15x)</option>
+                                <option value="" disabled selected>Select preset...</option>
+                                <option value="equal">Equal Weights (All Same)</option>
+                                <option value="5">Low (5)</option>
+                                <option value="15">Moderate (15)</option>
+                                <option value="30">High (30)</option>
+                                <option value="50">Dealbreaker (50)</option>
                             </select>
                         </div>
                         
@@ -739,7 +769,7 @@
                     </div>
 
                     <div class="sub-toolbar-helper">
-                        Grading Scale (A = Highest, F = Lowest) • <span style="color: #0066cc;">Click headers to configure metrics or view school spotlight</span>
+                        Rating Scale (5 = Highest, 1 = Lowest) • <span style="color: #0066cc;">Click headers to adjust weights or view school spotlight</span>
                     </div>
 
                     <div class="detail-drawer" id="schoolDrawer" style="border-left-color: #28a745;">
@@ -758,23 +788,23 @@
                         <p id="metricDrawerDesc" style="font-size: 13px; color: #555; background: #f9f9f9; padding: 8px; border-radius: 4px; margin-bottom: 14px; line-height: 1.4;"></p>
                         
                         <div style="display: flex; gap: 24px; align-items: center; flex-wrap: wrap;">
-                            <div style="flex: 1; min-width: 220px;">
+                            <div style="flex: 1; min-width: 240px;">
                                 <label style="display: flex; justify-content: space-between; font-weight: 600; font-size: 13px; margin-bottom: 6px;">
-                                    <span>Importance Weight:</span> 
+                                    <span>Metric Weight (Default: <span id="drawerDefaultWeightText"></span>):</span> 
                                     <span id="drawerWeightText" style="color: #0066cc; font-weight: 700;"></span>
                                 </label>
-                                <input type="range" id="drawerWeightSlider" min="1" max="4" step="1" oninput="handleDrawerWeightChange(this.value)" style="width: 100%; cursor: pointer;">
+                                <input type="range" id="drawerWeightSlider" min="0" max="50" step="5" oninput="handleDrawerWeightChange(this.value)" style="width: 100%; cursor: pointer;">
                             </div>
                             <div style="display: flex; align-items: center; gap: 8px; margin-top: 14px;">
                                 <input type="checkbox" id="drawerReverseCheck" onchange="handleDrawerReverseChange(this.checked)" style="width: 16px; height: 16px; cursor: pointer;">
-                                <label for="drawerReverseCheck" style="font-weight: 600; font-size: 13px; cursor: pointer;">Reverse Grade Scale (A ↔ F)</label>
+                                <label for="drawerReverseCheck" style="font-weight: 600; font-size: 13px; cursor: pointer;">Reverse Score Scale (5 ↔ 1)</label>
                             </div>
                         </div>
                     </div>
 
                     <div class="detail-drawer" id="detailDrawer">
                         <h4 id="drawerTitle"><span>Detail Evaluation</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeDetailDrawer()"></i></h4>
-                        <p id="drawerText">Click any grade in the table above to view specific evaluation details here.</p>
+                        <p id="drawerText">Click any score in the table above to view specific evaluation details here.</p>
                     </div>
 
                     <div class="table-responsive">
@@ -782,7 +812,10 @@
                     </div>
 
                     <div class="overall-ranking">
-                        <h3 style="margin-bottom: 15px;">Overall ranking (based on weights)</h3>
+                        <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: 15px; flex-wrap: wrap; gap: 8px;">
+                            <h3>Overall Ranking (Based on Active Weights)</h3>
+                            <span id="activeWeightsSummary" style="font-size: 12px; color: #555; font-weight: 500;"></span>
+                        </div>
                         <div id="rankingList"></div>
                     </div>
                 </div>
@@ -801,7 +834,7 @@
                             <img id="profLogoImg" src="" alt="School Logo" class="profile-logo" style="display: none;">
                             <div style="flex: 1;">
                                 <h2 id="profSchoolTitle" style="font-size: 22px; color: var(--text-primary, #1a1a1a); margin-bottom: 4px;">--</h2>
-                                <p style="font-size: 13px; color: var(--text-secondary, #666); margin-bottom: 10px;">Campus Overview & Operations Dashboard</p>
+                                <p id="profSchoolSubtitle" style="font-size: 13px; color: var(--text-secondary, #666); margin-bottom: 10px;">Campus Overview & Operations Dashboard</p>
                                 <div id="profQuickStats" style="display: flex; gap: 8px; flex-wrap: wrap; font-size: 12px;"></div>
                             </div>
                         </div>
@@ -830,14 +863,14 @@
                                     <div class="info-item-value" id="profTransit">--</div>
                                 </div>
                                 <div class="info-item">
-                                    <div class="info-item-label">Campus Topology</div>
+                                    <div class="info-item-label">Campus Topology & Outdoors</div>
                                     <div class="info-item-value" id="profTopology">--</div>
                                 </div>
                             </div>
 
-                            <!-- Card 2: Environment -->
+                            <!-- Card 2: Environment & Medical -->
                             <div class="info-card">
-                                <h3><i class="fas fa-tree"></i> Environment & Housing</h3>
+                                <h3><i class="fas fa-tree"></i> Environment, Housing & Clinical</h3>
                                 <div class="info-item">
                                     <div class="info-item-label">Neighborhood Vibe</div>
                                     <div class="info-item-value" id="profVibe">--</div>
@@ -846,9 +879,13 @@
                                     <div class="info-item-label">Housing Status</div>
                                     <div class="info-item-value" id="profHousing">--</div>
                                 </div>
+                                <div class="info-item">
+                                    <div class="info-item-label">Clinical & Medical Access</div>
+                                    <div class="info-item-value" id="profMedical">--</div>
+                                </div>
                             </div>
 
-                            <!-- Card 3: Academics & Research (100% Dynamic Container) -->
+                            <!-- Card 3: Academics & Research -->
                             <div class="info-card" style="grid-column: span 2;">
                                 <h3><i class="fas fa-microscope"></i> Academics & Research Tracks</h3>
                                 <div id="profAcademicsContainer" style="display: flex; flex-direction: column; gap: 12px;"></div>
@@ -856,38 +893,37 @@
                                 <div style="border-top: 1px dashed #ddd; padding-top: 10px; margin-top: 6px; display: flex; flex-direction: column; gap: 8px;">
                                     <div class="info-item-label">Institutional Links</div>
                                     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                                        <a id="linkOfficial" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 8px;"><i class="fas fa-globe"></i> Official</a>
-                                        <a id="linkAppily" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 8px; background-color: #f39c12;"><i class="fas fa-school"></i> Appily</a>
-                                        <a id="linkAdmissions" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 8px; background-color: #27ae60;"><i class="fas fa-user-graduate"></i> Admissions</a>
-                                        <a id="linkBio" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 8px; background-color: #8e44ad;"><i class="fas fa-dna"></i> Bio Dept</a>
+                                        <a id="linkOfficial" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-globe"></i> Official Site</a>
+                                        <a id="linkAdmissions" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #27ae60;"><i class="fas fa-user-graduate"></i> Admissions</a>
+                                        <a id="linkBio" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #8e44ad;"><i class="fas fa-dna"></i> Biochem / Bio Dept</a>
                                     </div>
                                     
                                     <div class="info-item-label" style="margin-top: 4px;">Research Portals</div>
                                     <div style="display: flex; gap: 6px; flex-wrap: wrap;">
-                                        <a id="linkRMP" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 8px;"><i class="fas fa-chalkboard-teacher"></i> RateMyProf</a>
-                                        <a id="linkUSNews" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 8px;"><i class="fas fa-award"></i> US News</a>
-                                        <a id="linkReddit" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 8px;"><i class="fab fa-reddit"></i> Reddit</a>
-                                        <a id="linkTikTok" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 8px;"><i class="fab fa-tiktok"></i> TikTok</a>
+                                        <a id="linkRMP" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-chalkboard-teacher"></i> RateMyProf</a>
+                                        <a id="linkUSNews" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-award"></i> US News</a>
+                                        <a id="linkReddit" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fab fa-reddit"></i> Reddit</a>
+                                        <a id="linkTikTok" href="#" target="_blank" class="action-btn secondary-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fab fa-tiktok"></i> TikTok</a>
                                     </div>
                                 </div>
                             </div>
 
                         </div>
 
-                        <!-- Common Data Set (CDS) Section -->
+                        <!-- Common Data Set (CDS 2025-26) Section -->
                         <div class="profile-section">
-                            <div class="profile-section-title"><i class="fas fa-chart-bar"></i> Common Data Set (CDS Data 2024-25)</div>
+                            <div class="profile-section-title"><i class="fas fa-chart-bar"></i> Common Data Set (2025–2026 Cycle)</div>
 
                             <div class="profile-cards-grid" style="margin-bottom: 20px;">
                                 <div class="info-card">
-                                    <h3>Admissions Snapshot</h3>
+                                    <h3>Enrollment & Selectivity</h3>
                                     <div class="info-item">
-                                        <div class="info-item-label">Cohort</div>
-                                        <div class="info-item-value" id="profCohort">--</div>
+                                        <div class="info-item-label">Undergraduate / Graduate</div>
+                                        <div class="info-item-value"><span id="profUndergradEnroll">--</span> Undergrad • <span id="profGradEnroll">--</span> Grad</div>
                                     </div>
                                     <div class="info-item">
-                                        <div class="info-item-label">Applicants / Admits</div>
-                                        <div class="info-item-value"><span id="profApplicants">--</span> / <span id="profAdmitted">--</span></div>
+                                        <div class="info-item-label">Total Campus Enrollment</div>
+                                        <div class="info-item-value" id="profTotalEnroll">--</div>
                                     </div>
                                     <div class="info-item">
                                         <div class="info-item-label">Acceptance Rate</div>
@@ -896,34 +932,22 @@
                                 </div>
 
                                 <div class="info-card">
-                                    <h3>Test Score Ranges (25-75th %ile)</h3>
-                                    <div class="info-item">
-                                        <div class="info-item-label">SAT Range & Policy</div>
-                                        <div class="info-item-value"><span id="profSATRange">--</span> <br><small id="profSATPolicy" style="color:#666;"></small></div>
-                                    </div>
-                                    <div class="info-item">
-                                        <div class="info-item-label">ACT Range & Policy</div>
-                                        <div class="info-item-value"><span id="profACTRange">--</span> <br><small id="profACTPolicy" style="color:#666;"></small></div>
-                                    </div>
-                                </div>
-
-                                <div class="info-card">
                                     <h3>Student Outcomes</h3>
                                     <div class="info-item">
-                                        <div class="info-item-label">1st Year Retention</div>
+                                        <div class="info-item-label">1st-Year Retention Rate</div>
                                         <div class="info-item-value" id="profRetention">--</div>
                                     </div>
                                     <div class="info-item">
-                                        <div class="info-item-label">4-Yr / 6-Yr Grad Rate</div>
+                                        <div class="info-item-label">4-Yr / 6-Yr Graduation Rate</div>
                                         <div class="info-item-value"><span id="prof4YrGrad">--</span> / <span id="prof6YrGrad">--</span></div>
                                     </div>
                                     <div class="info-item">
-                                        <div class="info-item-label">Student:Faculty Ratio</div>
+                                        <div class="info-item-label">Student : Faculty Ratio</div>
                                         <div class="info-item-value" id="profStudentFacultyRatio">--</div>
                                     </div>
                                 </div>
 
-                                <div class="info-card">
+                                <div class="info-card" style="grid-column: span 2;">
                                     <h3>High School GPA Distribution</h3>
                                     <div class="gpa-card-content">
                                         <div class="gpa-chart-container-horizontal" id="profGPAChartBars"></div>
@@ -933,29 +957,41 @@
                                                 <span class="gpa-stat-val" id="profAvgGPA">--</span>
                                             </div>
                                             <div class="gpa-stat-item">
-                                                <span class="gpa-stat-label">Top 10% Rank</span>
-                                                <span class="gpa-stat-val" id="profTopTenPercent">--</span>
+                                                <span class="gpa-stat-label">GPA ≥ 3.75</span>
+                                                <span class="gpa-stat-val" id="profTopGpaShare">--</span>
                                             </div>
                                         </div>
                                     </div>
                                 </div>
                             </div>
 
-                            <!-- COA Cards -->
+                            <!-- Cost Notes Banner -->
+                            <div class="cost-note-banner" id="profCostNoteBanner" style="display: none;">
+                                <i class="fas fa-tag" style="font-size: 16px; color: #0066cc;"></i>
+                                <div><strong>Aid & Tuition Note:</strong> <span id="profCostNotes">--</span></div>
+                            </div>
+
+                            <!-- Direct Billable Cost Cards -->
                             <div class="profile-cards-grid">
                                 <div class="info-card" style="border-left: 4px solid #0066cc;">
-                                    <h3>In-State Cost of Attendance</h3>
-                                    <div class="info-item"><div class="info-item-label">Tuition & Fees</div><div class="info-item-value" id="profInTuition">--</div></div>
-                                    <div class="info-item"><div class="info-item-label">Room & Board</div><div class="info-item-value" id="profInRoom">--</div></div>
-                                    <div class="info-item"><div class="info-item-label">Books & Supplies</div><div class="info-item-value" id="profInBooks">--</div></div>
-                                    <div class="info-item" style="margin-top: 4px;"><div class="info-item-label">Total COA</div><div class="info-item-value" id="profInCOA" style="font-weight: 700; color: #0066cc;">--</div></div>
+                                    <h3>In-State Direct Billable (Annual)</h3>
+                                    <div class="info-item"><div class="info-item-label">Base Tuition</div><div class="info-item-value" id="profInTuition">--</div></div>
+                                    <div class="info-item"><div class="info-item-label">Required Fees</div><div class="info-item-value" id="profInFees">--</div></div>
+                                    <div class="info-item"><div class="info-item-label">On-Campus Room & Board</div><div class="info-item-value" id="profInRoom">--</div></div>
+                                    <div class="info-item" style="margin-top: 4px; padding-top: 6px; border-top: 1px solid #eee;">
+                                        <div class="info-item-label">Total Direct Billable</div>
+                                        <div class="info-item-value" id="profInBillableTotal" style="font-weight: 700; color: #0066cc; font-size: 16px;">--</div>
+                                    </div>
                                 </div>
                                 <div class="info-card" style="border-left: 4px solid #d9534f;">
-                                    <h3>Out-of-State Cost of Attendance</h3>
-                                    <div class="info-item"><div class="info-item-label">Tuition & Fees</div><div class="info-item-value" id="profOutTuition">--</div></div>
-                                    <div class="info-item"><div class="info-item-label">Room & Board</div><div class="info-item-value" id="profOutRoom">--</div></div>
-                                    <div class="info-item"><div class="info-item-label">Books & Supplies</div><div class="info-item-value" id="profOutBooks">--</div></div>
-                                    <div class="info-item" style="margin-top: 4px;"><div class="info-item-label">Total COA</div><div class="info-item-value" id="profOutCOA" style="font-weight: 700; color: #d9534f;">--</div></div>
+                                    <h3>Out-of-State Direct Billable (Annual)</h3>
+                                    <div class="info-item"><div class="info-item-label">Base Tuition (Sticker)</div><div class="info-item-value" id="profOutTuition">--</div></div>
+                                    <div class="info-item"><div class="info-item-label">Required Fees</div><div class="info-item-value" id="profOutFees">--</div></div>
+                                    <div class="info-item"><div class="info-item-label">On-Campus Room & Board</div><div class="info-item-value" id="profOutRoom">--</div></div>
+                                    <div class="info-item" style="margin-top: 4px; padding-top: 6px; border-top: 1px solid #eee;">
+                                        <div class="info-item-label">Total Direct Billable (Before Merit)</div>
+                                        <div class="info-item-value" id="profOutBillableTotal" style="font-weight: 700; color: #d9534f; font-size: 16px;">--</div>
+                                    </div>
                                 </div>
                             </div>
                         </div>
@@ -989,78 +1025,91 @@
         let schools = [];
         let metricsList = [];
         let metricsHelpMap = {};
+        let defaultWeightsMap = {};
         let metricReversals = {};
-        let metricWeights = {}; 
+        let metricWeights = {};
         let hiddenSchools = new Set();
         let hiddenMetrics = new Set();
         let profilesData = {};
-        let currentCalculatedRankings = []; 
+        let currentCalculatedRankings = [];
         let isAxisFlipped = false;
         let activeMetricId = null;
         let activeSchoolName = null;
 
         const scoreClassMap = {
-            'A': 'high', 'B': 'good', 'C': 'medium', 'D': 'low', 'F': 'very-low'
+            5: 'high',
+            4: 'good',
+            3: 'medium',
+            2: 'low',
+            1: 'very-low'
         };
 
-        const importanceMap = {
-            1: { label: 'Not Important', weight: 1 },
-            2: { label: 'Somewhat', weight: 2 },
-            3: { label: 'Very Important', weight: 3 },
-            4: { label: 'Dealbreaker', weight: 15 }
-        };
+        function getEffectiveScore(rawVal, metricId) {
+            const num = Number(rawVal) || 3;
+            if (metricReversals[metricId]) {
+                return 6 - num;
+            }
+            return num;
+        }
 
         async function loadJSONData() {
             try {
-                let jsonData;
-                try {
-                    const response = await fetch(jsonUrl);
-                    if (!response.ok) throw new Error(`HTTP error ${response.status}`);
-                    jsonData = await response.json();
-                } catch (fetchErr) {
-                    console.warn("Fetch failed. Loading local embedded fallback.");
-                    const embeddedScript = document.getElementById("college-data-json");
-                    if (embeddedScript) {
-                        jsonData = JSON.parse(embeddedScript.textContent);
-                    } else {
-                        throw fetchErr;
-                    }
-                }
+                const response = await fetch(jsonUrl);
+                if (!response.ok) throw new Error(`HTTP error ${response.status}`);
+                const jsonData = await response.json();
 
                 metricsHelpMap = jsonData.metrics_descriptions || {};
-                
-                const metricKeys = Object.keys(metricsHelpMap);
+                defaultWeightsMap = jsonData.default_weights || {};
+                const ratingsMap = jsonData.school_ratings || {};
+
+                const metricKeys = Object.keys(metricsHelpMap).length > 0
+                    ? Object.keys(metricsHelpMap)
+                    : Object.keys(defaultWeightsMap);
+
                 metricsList = metricKeys.map(id => {
-                    if (metricWeights[id] === undefined) metricWeights[id] = 3;
-                    let formattedName = id === 'CLS' ? 'CLS' : id.charAt(0).toUpperCase() + id.slice(1).replace(/_/g, ' ');
-                    return { id: id, name: formattedName };
+                    const defW = defaultWeightsMap[id] !== undefined ? Number(defaultWeightsMap[id]) : 10;
+                    if (metricWeights[id] === undefined) metricWeights[id] = defW;
+                    return { id: id, name: id };
                 });
+
+                metricsList.sort((a, b) => (defaultWeightsMap[b.id] || 0) - (defaultWeightsMap[a.id] || 0));
 
                 schools = [];
                 profilesData = {};
 
-                (jsonData.schools || jsonData || []).forEach(item => {
+                (jsonData.schools || []).forEach(item => {
                     const schoolCode = item.school;
-                    const location = item.location;
-                    const cds = item.cds_2024_2025 || {};
-                    const enrollment = cds.enrollment?.undergraduate_total || 0;
-                    const officialName = cds.general?.official_name || schoolCode;
-                    const grades = item.grades || {};
-                    const details = item.details || {};
+                    const mascot = item.mascot || "";
+                    const location = item.location || "";
                     const prof = item.profile || {};
+                    const cds = item.cds_2025_2026 || {};
+                    const undergrad = cds.enrollment?.undergraduate || 0;
+                    const grad = cds.enrollment?.graduate || 0;
+                    const officialName = prof.official_name || schoolCode;
+                    const fullTitle = mascot ? `${officialName} (${mascot})` : officialName;
+
+                    const ratingEntry = ratingsMap[schoolCode] || {};
+                    const ratings = ratingEntry.ratings || {};
+                    const details = ratingEntry.details || {};
 
                     schools.push({
                         fullName: schoolCode,
+                        mascot: mascot,
                         displayName: officialName,
-                        location,
-                        enrollment,
-                        grades,
-                        details
+                        fullTitle: fullTitle,
+                        location: location,
+                        undergradEnrollment: undergrad,
+                        gradEnrollment: grad,
+                        totalEnrollment: undergrad + grad,
+                        ratings: ratings,
+                        details: details
                     });
 
                     profilesData[schoolCode.toLowerCase()] = {
                         fullName: schoolCode,
+                        mascot: mascot,
                         displayName: officialName,
+                        fullTitle: fullTitle,
                         photo1: prof.photo_1,
                         photo2: prof.photo_2,
                         photo3: prof.photo_3,
@@ -1071,20 +1120,19 @@
                         vibe: prof.neighborhood_vibe,
                         housing: prof.housing_status,
                         medical: prof.medical_access,
-                        linkAdmissions: prof.link_admissions,
-                        linkBio: prof.link_bio_dept,
-                        linkOfficial: prof.link_official_site,
+                        calendar: prof.academic_calendar,
+                        links: prof.links || {},
                         schoolLogo: prof.school_logo,
-                        linkAppily: prof.link_appily,
-                        cds_2024_2025: cds,
+                        costNotes: item.cost_notes || "",
+                        cds_2025_2026: cds,
                         profile: prof
                     };
                 });
 
-                metricsList.sort((a, b) => a.name.localeCompare(b.name));
-                schools.sort((a, b) => a.displayName.localeCompare(b.displayName));
+                calculateRankings();
+                const rankOrder = new Map(currentCalculatedRankings.map(r => [r.name, r.rank]));
+                schools.sort((a, b) => (rankOrder.get(a.fullName) || 99) - (rankOrder.get(b.fullName) || 99));
 
-                calculateRankings(); 
                 populateSchoolDropdown();
                 renderSchoolFilterCheckboxes();
                 renderMetricFilterCheckboxes();
@@ -1094,7 +1142,7 @@
                 console.error('Error loading JSON data:', error);
                 const errorMsg = document.createElement('p');
                 errorMsg.style.cssText = 'color: red; margin-top: 20px; font-weight: bold;';
-                errorMsg.textContent = 'Could not load data: ' + error.message;
+                errorMsg.textContent = 'Could not load college_data.json: ' + error.message;
                 const content = document.querySelector('.content');
                 if (content) content.insertBefore(errorMsg, content.firstChild);
             }
@@ -1107,7 +1155,7 @@
             schools.forEach(s => {
                 const opt = document.createElement('option');
                 opt.value = s.fullName;
-                opt.textContent = s.displayName;
+                opt.textContent = s.fullTitle;
                 select.appendChild(opt);
             });
             if (schools.length > 0) {
@@ -1128,7 +1176,7 @@
                 div.className = 'school-filter-item';
                 div.innerHTML = `
                     <input type="checkbox" id="filter-school-${safeId}" ${isChecked ? 'checked' : ''} onchange="toggleSchoolVisibility('${s.fullName.replace(/'/g, "\\'")}', this.checked)" style="cursor: pointer; width: 15px; height: 15px;">
-                    <label for="filter-school-${safeId}" style="cursor: pointer; flex: 1; user-select: none;">${s.displayName}</label>
+                    <label for="filter-school-${safeId}" style="cursor: pointer; flex: 1; user-select: none;">${s.fullName} — ${s.mascot || s.displayName}</label>
                 `;
                 listContainer.appendChild(div);
             });
@@ -1146,11 +1194,12 @@
             metricsList.forEach(m => {
                 const isChecked = !hiddenMetrics.has(m.id);
                 const safeId = m.id.replace(/[^a-zA-Z0-9]/g, '');
+                const w = metricWeights[m.id] ?? 0;
                 const div = document.createElement('div');
                 div.className = 'metric-filter-item';
                 div.innerHTML = `
                     <input type="checkbox" id="filter-metric-${safeId}" ${isChecked ? 'checked' : ''} onchange="toggleMetricVisibility('${m.id}', this.checked)" style="cursor: pointer; width: 15px; height: 15px;">
-                    <label for="filter-metric-${safeId}" style="cursor: pointer; flex: 1; user-select: none;">${m.name}</label>
+                    <label for="filter-metric-${safeId}" style="cursor: pointer; flex: 1; user-select: none;">${m.name} (${w})</label>
                 `;
                 listContainer.appendChild(div);
             });
@@ -1231,35 +1280,37 @@
         function renderTable() {
             const table = document.getElementById('comparisonTable');
             if (!table || schools.length === 0) return;
-            
+
             const visibleSchools = schools.filter(s => !hiddenSchools.has(s.fullName));
             const visibleMetrics = metricsList.filter(m => !hiddenMetrics.has(m.id));
+            const totalActiveWeight = visibleMetrics.reduce((sum, m) => sum + (metricWeights[m.id] ?? 0), 0);
             let html = '';
 
             if (!isAxisFlipped) {
                 html += `<thead><tr><th>Metric</th>`;
-                visibleSchools.forEach(s => { 
-                    html += `<th class="col-compact" style="cursor: pointer;" onclick="openSchoolDrawer('${s.fullName.replace(/'/g, "\\'")}')">${s.fullName} <i class="fas fa-info-circle" style="font-size: 11px; opacity: 0.6; margin-left: 2px;"></i></th>`; 
+                visibleSchools.forEach(s => {
+                    html += `<th class="col-compact" style="cursor: pointer;" onclick="openSchoolDrawer('${s.fullName.replace(/'/g, "\\'")}')">
+                        <div>${s.fullName} <i class="fas fa-info-circle" style="font-size: 11px; opacity: 0.6; margin-left: 2px;"></i></div>
+                        <div style="font-size: 11px; font-weight: 500; color: #666;">${s.mascot}</div>
+                    </th>`;
                 });
                 html += `</tr></thead><tbody>`;
 
                 visibleMetrics.forEach(m => {
-                    const currentWeightVal = metricWeights[m.id];
-                    const weightMultiplier = importanceMap[currentWeightVal] ? importanceMap[currentWeightVal].weight : 3;
-                    const isReversed = Boolean(metricReversals[m.id]);
+                    const rawW = metricWeights[m.id] ?? 0;
+                    const pctShare = totalActiveWeight > 0 ? Math.round((rawW / totalActiveWeight) * 100) : 0;
 
                     html += `<tr>`;
                     html += `<th style="cursor: pointer;" onclick="openMetricDrawer('${m.id}')">`;
                     html += `<div class="metric-th-content">`;
                     html += `<span>${m.name} <i class="fas fa-sliders-h" style="font-size: 11px; opacity: 0.6; margin-left: 4px;"></i></span>`;
-                    html += `<span class="metric-badge">${weightMultiplier}x</span>`;
+                    html += `<span class="metric-badge" title="Raw weight: ${rawW}">${pctShare}%</span>`;
                     html += `</div></th>`;
 
                     visibleSchools.forEach(s => {
-                        let grade = s.grades[m.id] || 'C';
-                        if (isReversed) grade = {'A':'F', 'B':'D', 'C':'C', 'D':'B', 'F':'A'}[grade] || grade;
-                        const cls = scoreClassMap[grade] || 'medium';
-                        html += `<td class="col-compact"><span class="score ${cls}" onclick="showDetail('${s.fullName.replace(/'/g, "\\'")}', '${m.name}', '${grade}', '${encodeURIComponent(s.details[m.id] || '')}', this)">${grade}</span></td>`;
+                        const scoreVal = getEffectiveScore(s.ratings[m.id], m.id);
+                        const cls = scoreClassMap[scoreVal] || 'medium';
+                        html += `<td class="col-compact"><span class="score ${cls}" onclick="showDetail('${s.fullName.replace(/'/g, "\\'")}', '${m.name}', ${scoreVal}, '${encodeURIComponent(s.details[m.id] || '')}', this)">${scoreVal}</span></td>`;
                     });
                     html += `</tr>`;
                 });
@@ -1267,24 +1318,23 @@
             } else {
                 html += `<thead><tr><th>School</th>`;
                 visibleMetrics.forEach(m => {
-                    const currentWeightVal = metricWeights[m.id];
-                    const weightMultiplier = importanceMap[currentWeightVal] ? importanceMap[currentWeightVal].weight : 3;
+                    const rawW = metricWeights[m.id] ?? 0;
+                    const pctShare = totalActiveWeight > 0 ? Math.round((rawW / totalActiveWeight) * 100) : 0;
                     html += `<th class="col-compact" style="cursor: pointer;" onclick="openMetricDrawer('${m.id}')">`;
                     html += `<div style="display: flex; align-items: center; justify-content: center; gap: 6px;">`;
-                    html += `<span>${m.name}</span> <span class="metric-badge">${weightMultiplier}x</span>`;
+                    html += `<span>${m.name}</span> <span class="metric-badge">${pctShare}%</span>`;
                     html += `</div></th>`;
                 });
                 html += `</tr></thead><tbody>`;
 
                 visibleSchools.forEach(s => {
                     html += `<tr>`;
-                    html += `<th style="cursor: pointer;" onclick="openSchoolDrawer('${s.fullName.replace(/'/g, "\\'")}')">${s.fullName} <i class="fas fa-info-circle" style="font-size: 11px; opacity: 0.6; margin-left: 4px;"></i></th>`;
+                    html += `<th style="cursor: pointer;" onclick="openSchoolDrawer('${s.fullName.replace(/'/g, "\\'")}')">${s.fullName} <span style="font-weight: 400; color: #666; font-size: 12px;">(${s.mascot})</span> <i class="fas fa-info-circle" style="font-size: 11px; opacity: 0.6; margin-left: 4px;"></i></th>`;
                     
                     visibleMetrics.forEach(m => {
-                        let grade = s.grades[m.id] || 'C';
-                        if (metricReversals[m.id]) grade = {'A':'F', 'B':'D', 'C':'C', 'D':'B', 'F':'A'}[grade] || grade;
-                        const cls = scoreClassMap[grade] || 'medium';
-                        html += `<td class="col-compact"><span class="score ${cls}" onclick="showDetail('${s.fullName.replace(/'/g, "\\'")}', '${m.name}', '${grade}', '${encodeURIComponent(s.details[m.id] || '')}', this)">${grade}</span></td>`;
+                        const scoreVal = getEffectiveScore(s.ratings[m.id], m.id);
+                        const cls = scoreClassMap[scoreVal] || 'medium';
+                        html += `<td class="col-compact"><span class="score ${cls}" onclick="showDetail('${s.fullName.replace(/'/g, "\\'")}', '${m.name}', ${scoreVal}, '${encodeURIComponent(s.details[m.id] || '')}', this)">${scoreVal}</span></td>`;
                     });
                     html += `</tr>`;
                 });
@@ -1308,44 +1358,45 @@
             const body = document.getElementById('schoolDrawerBody');
 
             const profileObj = profilesData[schoolFullName.toLowerCase()];
-            const officialName = profileObj ? profileObj.displayName : s.displayName;
+            const headerTitle = profileObj ? profileObj.fullTitle : s.fullTitle;
 
             const rankData = currentCalculatedRankings.find(r => r.name === schoolFullName);
             const rankDisplay = rankData ? `#${rankData.rank} of ${schools.length}` : 'Unranked';
-            const percentageDisplay = rankData ? `${rankData.score}%` : 'N/A';
+            const scoreDisplay = rankData ? `${rankData.weightedAvg} / 5.00 (${rankData.score}%)` : 'N/A';
 
-            title.innerHTML = `<span><i class="fas fa-university" style="margin-right: 8px;"></i>${officialName} Spotlight</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeSchoolDrawer()"></i>`;
+            title.innerHTML = `<span><i class="fas fa-university" style="margin-right: 8px;"></i>${headerTitle} Spotlight</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeSchoolDrawer()"></i>`;
 
             let strengths = [], concerns = [];
             metricsList.forEach(m => {
-                let grade = s.grades[m.id] || 'C';
-                if (metricReversals[m.id]) grade = {'A':'F', 'B':'D', 'C':'C', 'D':'B', 'F':'A'}[grade] || grade;
-                if (grade === 'A' || grade === 'B') strengths.push(`${m.name} (${grade})`);
-                else if (grade === 'D' || grade === 'F') concerns.push(`${m.name} (${grade})`);
+                const scoreVal = getEffectiveScore(s.ratings[m.id], m.id);
+                if (scoreVal >= 4) strengths.push(`${m.name} (${scoreVal}/5)`);
+                else if (scoreVal <= 2) concerns.push(`${m.name} (${scoreVal}/5)`);
             });
 
             body.innerHTML = `
-                <div style="margin-bottom: 14px; max-width: 280px; background: #fafafa; padding: 8px; border-radius: 8px; border: 1px solid #e0e0e0; text-align: left;">
-                    <canvas id="spotlightRadarChart"></canvas>
-                </div>
-                <div style="display: flex; flex-direction: column; gap: 10px; font-size: 13px; margin-bottom: 14px; text-align: left;">
-                    <div style="background: #f4f9f4; padding: 10px; border-radius: 6px; border: 1px solid #ceead6;">
-                        <strong style="color: #274E13;"><i class="fas fa-check-circle"></i> Key Strengths:</strong><br>
-                        ${strengths.length > 0 ? strengths.join(', ') : 'None marked A or B'}
+                <div style="display: flex; gap: 20px; flex-wrap: wrap; align-items: flex-start; margin-bottom: 14px;">
+                    <div style="flex: 0 0 280px; max-width: 100%; background: #fafafa; padding: 8px; border-radius: 8px; border: 1px solid #e0e0e0;">
+                        <canvas id="spotlightRadarChart"></canvas>
                     </div>
-                    <div style="background: #fdf2f2; padding: 10px; border-radius: 6px; border: 1px solid #fad2cf;">
-                        <strong style="color: #c5221f;"><i class="fas fa-exclamation-circle"></i> Areas of Concern:</strong><br>
-                        ${concerns.length > 0 ? concerns.join(', ') : 'None marked D or F'}
+                    <div style="flex: 1; min-width: 240px; display: flex; flex-direction: column; gap: 10px; font-size: 13px;">
+                        <div style="background: #f4f9f4; padding: 10px; border-radius: 6px; border: 1px solid #ceead6;">
+                            <strong style="color: #137333;"><i class="fas fa-check-circle"></i> Key Strengths (4–5):</strong><br>
+                            ${strengths.length > 0 ? strengths.join(', ') : 'None rated 4 or 5'}
+                        </div>
+                        <div style="background: #fdf2f2; padding: 10px; border-radius: 6px; border: 1px solid #fad2cf;">
+                            <strong style="color: #c5221f;"><i class="fas fa-exclamation-circle"></i> Areas of Concern (1–2):</strong><br>
+                            ${concerns.length > 0 ? concerns.join(', ') : 'None rated 1 or 2'}
+                        </div>
+                        <div style="display: flex; gap: 16px; flex-wrap: wrap; background: #f8f9fa; padding: 10px; border-radius: 6px; border: 1px solid #eee;">
+                            <div><strong>🏆 Ranking:</strong> ${rankDisplay}</div>
+                            <div><strong>📊 Weighted Score:</strong> ${scoreDisplay}</div>
+                            <div><strong>📍 Location:</strong> ${s.location}</div>
+                            <div><strong>👥 Undergrad / Grad:</strong> ${Number(s.undergradEnrollment).toLocaleString()} / ${Number(s.gradEnrollment).toLocaleString()}</div>
+                        </div>
                     </div>
-                </div>
-                <div style="display: flex; gap: 20px; flex-wrap: wrap; margin-bottom: 14px; font-size: 13px; background: #f8f9fa; padding: 10px; border-radius: 6px; text-align: left;">
-                    <div><strong>🏆 Current Ranking:</strong> ${rankDisplay}</div>
-                    <div><strong>📊 Weighted Score:</strong> ${percentageDisplay}</div>
-                    <div><strong>📍 Location:</strong> ${s.location}</div>
-                    <div><strong>👥 Enrollment:</strong> ${Number(s.enrollment).toLocaleString()}</div>
                 </div>
                 <button class="action-btn" style="font-size: 12px; padding: 6px 12px;" onclick="switchToProfileTab('${s.fullName.replace(/'/g, "\\'")}')">
-                    <i class="fas fa-external-link-alt"></i> View Full Profile & Campus Tour
+                    <i class="fas fa-external-link-alt"></i> View Full Profile, CDS Stats & Campus Tour
                 </button>
             `;
             drawer.classList.add('open');
@@ -1355,16 +1406,15 @@
                 const ctx = document.getElementById('spotlightRadarChart');
                 if (ctx) {
                     if (window.spotlightChartInstance) window.spotlightChartInstance.destroy();
-                    const gradeToVal = { 'A': 5, 'B': 4, 'C': 3, 'D': 2, 'F': 1 };
                     const labels = metricsList.map(m => m.name);
-                    const values = metricsList.map(m => gradeToVal[s.grades[m.id] || 'C'] || 3);
+                    const values = metricsList.map(m => getEffectiveScore(s.ratings[m.id], m.id));
                     
                     window.spotlightChartInstance = new Chart(ctx, {
                         type: 'radar',
                         data: {
                             labels: labels,
                             datasets: [{
-                                label: 'Grade Footprint',
+                                label: 'Rating (1–5)',
                                 data: values,
                                 backgroundColor: 'rgba(0, 102, 204, 0.15)',
                                 borderColor: '#0066cc',
@@ -1430,52 +1480,40 @@
             dashboard.style.display = 'flex';
             noMsg.style.display = 'none';
 
-            // Reset dynamic containers
             document.getElementById('profGPAChartBars').innerHTML = '';
             document.getElementById('profileGallery').innerHTML = '';
             document.getElementById('profQuickStats').innerHTML = '';
 
-            // POPULATE ACADEMICS & RESEARCH DYNAMICALLY
             const acadContainer = document.getElementById('profAcademicsContainer');
             if (acadContainer) {
                 acadContainer.innerHTML = '';
-
                 const acadData = data.profile?.academics || {};
                 const acadKeys = Object.keys(acadData);
 
-                if (acadKeys.length === 0) {
-                    acadContainer.innerHTML = `
-                        <div class="info-item">
-                            <div class="info-item-label">Clinical / Medical Access</div>
-                            <div class="info-item-value">${data.medical || '--'}</div>
-                        </div>
+                acadKeys.forEach(key => {
+                    const label = key.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
+                    const value = acadData[key];
+                    const itemDiv = document.createElement('div');
+                    itemDiv.className = 'info-item';
+                    itemDiv.innerHTML = `
+                        <div class="info-item-label">${label}</div>
+                        <div class="info-item-value">${value || '--'}</div>
                     `;
-                } else {
-                    acadKeys.forEach(key => {
-                        const label = key.replace(/_/g, ' ').replace(/\b\w/g, l => l.toUpperCase());
-                        const value = acadData[key];
-                        
-                        const itemDiv = document.createElement('div');
-                        itemDiv.className = 'info-item';
-                        itemDiv.innerHTML = `
-                            <div class="info-item-label">${label}</div>
-                            <div class="info-item-value">${value || '--'}</div>
-                        `;
-                        acadContainer.appendChild(itemDiv);
-                    });
-                }
+                    acadContainer.appendChild(itemDiv);
+                });
             }
 
-            // Set Header & Quick Info
-            document.getElementById('profSchoolTitle').textContent = data.displayName || data.fullName || '--';
+            document.getElementById('profSchoolTitle').textContent = data.fullTitle || data.displayName || '--';
+            document.getElementById('profSchoolSubtitle').textContent = `${data.calendar || 'Semester'} Calendar • Campus Overview & Operations Dashboard`;
             
             const sObj = schools.find(item => item.fullName.toLowerCase() === schoolKey.toLowerCase());
             const rankData = currentCalculatedRankings.find(r => r.name.toLowerCase() === schoolKey.toLowerCase());
             
             if (sObj) {
                 document.getElementById('profQuickStats').innerHTML = `
-                    <span style="background: #e6f0ff; color: #0066cc; padding: 4px 10px; border-radius: 12px; font-weight: 600;">🏆 Rank: #${rankData ? rankData.rank : 'N/A'}</span>
-                    <span style="background: #f1f3f4; color: #3c4043; padding: 4px 10px; border-radius: 12px; font-weight: 500;">👥 Enrollment: ${Number(sObj.enrollment || 0).toLocaleString()}</span>
+                    <span style="background: #e6f0ff; color: #0066cc; padding: 4px 10px; border-radius: 12px; font-weight: 600;">🏆 Rank: #${rankData ? rankData.rank : 'N/A'} (${rankData ? rankData.weightedAvg + '/5' : ''})</span>
+                    <span style="background: #f1f3f4; color: #3c4043; padding: 4px 10px; border-radius: 12px; font-weight: 500;">👥 Undergrad: ${Number(sObj.undergradEnrollment || 0).toLocaleString()}</span>
+                    <span style="background: #f1f3f4; color: #3c4043; padding: 4px 10px; border-radius: 12px; font-weight: 500;">🎓 Grad: ${Number(sObj.gradEnrollment || 0).toLocaleString()}</span>
                     <span style="background: #f1f3f4; color: #3c4043; padding: 4px 10px; border-radius: 12px; font-weight: 500;">📍 ${sObj.location || '--'}</span>
                 `;
             }
@@ -1489,18 +1527,17 @@
                 logoImg.style.display = 'none';
             }
 
-            // Direct Mapping
             document.getElementById('profAirport').textContent = data.airport || '--';
             document.getElementById('profTransit').textContent = data.transit || '--';
             document.getElementById('profTopology').textContent = data.topology || '--';
             document.getElementById('profVibe').textContent = data.vibe || '--';
             document.getElementById('profHousing').textContent = data.housing || '--';
+            document.getElementById('profMedical').textContent = data.medical || '--';
 
-            // Institutional Links
-            document.getElementById('linkOfficial').href = data.linkOfficial || '#';
-            document.getElementById('linkAppily').href = data.linkAppily || '#';
-            document.getElementById('linkAdmissions').href = data.linkAdmissions || '#';
-            document.getElementById('linkBio').href = data.linkBio || '#';
+            const links = data.links || {};
+            document.getElementById('linkOfficial').href = links.official || '#';
+            document.getElementById('linkAdmissions').href = links.admissions || '#';
+            document.getElementById('linkBio').href = links.bio_dept || '#';
 
             const officialTitle = data.displayName || (sObj ? sObj.displayName : schoolKey);
             const queryTitle = encodeURIComponent(officialTitle);
@@ -1510,26 +1547,35 @@
             document.getElementById('linkReddit').href = `https://www.reddit.com/search/?q=${queryTitle}&type=sr`;
             document.getElementById('linkTikTok').href = `https://www.tiktok.com/search?q=${queryTitle}+college+tour`;
 
-            // Common Data Set
-            const cds = data.cds_2024_2025 || {};
+            const cds = data.cds_2025_2026 || {};
+            const enroll = cds.enrollment || {};
+            const ug = Number(enroll.undergraduate || 0);
+            const gr = Number(enroll.graduate || 0);
+            document.getElementById('profUndergradEnroll').textContent = ug ? ug.toLocaleString() : '--';
+            document.getElementById('profGradEnroll').textContent = gr ? gr.toLocaleString() : '--';
+            document.getElementById('profTotalEnroll').textContent = (ug + gr) ? (ug + gr).toLocaleString() : '--';
+
             const adm = cds.admissions || {};
-            document.getElementById('profCohort').textContent = adm.cohort || '--';
-            document.getElementById('profApplicants').textContent = adm.applicants ? Number(adm.applicants).toLocaleString() : '--';
-            document.getElementById('profAdmitted').textContent = adm.admits ? Number(adm.admits).toLocaleString() : '--';
-            document.getElementById('profAccRate').textContent = adm.acceptance_rate_pct ? `${adm.acceptance_rate_pct.toFixed(1)}%` : '--';
+            document.getElementById('profAccRate').textContent = adm.acceptance_rate_pct ? `${Number(adm.acceptance_rate_pct).toFixed(1)}%` : '--';
 
             const gpaData = cds.gpa || {};
-            document.getElementById('profAvgGPA').textContent = gpaData.average_hs_gpa ? gpaData.average_hs_gpa.toFixed(2) : '--';
-            document.getElementById('profTopTenPercent').textContent = gpaData.class_rank_top_10_pct ? `${gpaData.class_rank_top_10_pct}%` : '--';
+            document.getElementById('profAvgGPA').textContent = gpaData.average_hs_gpa ? Number(gpaData.average_hs_gpa).toFixed(2) : '--';
 
             if (gpaData.distribution_pct) {
+                const dist = gpaData.distribution_pct;
+                const topShare = (Number(dist['4.0'] || 0) + Number(dist['3.75-3.99'] || 0));
+                document.getElementById('profTopGpaShare').textContent = topShare > 0 ? `${topShare.toFixed(0)}%` : '--';
+
                 const gpaBands = [
-                    { label: '4.0', key: '4.0' }, { label: '3.75-3.99', key: '3.75-3.99' },
-                    { label: '3.50-3.74', key: '3.50-3.74' }, { label: '3.25-3.49', key: '3.25-3.49' },
-                    { label: '3.00-3.24', key: '3.00-3.24' }, { label: '< 3.0', key: 'below_3.0' }
+                    { label: '4.0', key: '4.0' },
+                    { label: '3.75-3.99', key: '3.75-3.99' },
+                    { label: '3.50-3.74', key: '3.50-3.74' },
+                    { label: '3.25-3.49', key: '3.25-3.49' },
+                    { label: '3.00-3.24', key: '3.00-3.24' },
+                    { label: '< 3.0', key: 'below_3.0' }
                 ];
                 gpaBands.forEach(band => {
-                    const percent = gpaData.distribution_pct[band.key] || 0;
+                    const percent = Number(dist[band.key] || 0);
                     const row = document.createElement('div');
                     row.className = 'gpa-row';
                     row.innerHTML = `
@@ -1542,31 +1588,40 @@
                     `;
                     document.getElementById('profGPAChartBars').appendChild(row);
                 });
+            } else {
+                document.getElementById('profTopGpaShare').textContent = '--';
             }
 
-            const tests = cds.test_scores || {};
-            document.getElementById('profSATRange').textContent = tests.sat_composite_25_75 || '--';
-            document.getElementById('profSATPolicy').textContent = tests.policy || '';
-            document.getElementById('profACTRange').textContent = tests.act_composite_25_75 || '--';
-            document.getElementById('profACTPolicy').textContent = tests.policy || '';
+            const costBanner = document.getElementById('profCostNoteBanner');
+            if (data.costNotes && data.costNotes.trim() !== '') {
+                document.getElementById('profCostNotes').textContent = data.costNotes;
+                costBanner.style.display = 'flex';
+            } else {
+                costBanner.style.display = 'none';
+            }
 
-            const coa = cds.cost_annual || {};
-            document.getElementById('profInTuition').textContent = formatCurrency(coa.tuition_in_state);
-            document.getElementById('profInRoom').textContent = formatCurrency(coa.room_and_board_on_campus);
-            document.getElementById('profInBooks').textContent = formatCurrency(coa.books_supplies);
-            document.getElementById('profInCOA').textContent = formatCurrency(coa.est_full_coa_in_state);
-            document.getElementById('profOutTuition').textContent = formatCurrency(coa.tuition_out_of_state);
-            document.getElementById('profOutRoom').textContent = formatCurrency(coa.room_and_board_on_campus);
-            document.getElementById('profOutBooks').textContent = formatCurrency(coa.books_supplies);
-            document.getElementById('profOutCOA').textContent = formatCurrency(coa.est_full_coa_out_of_state);
+            const bill = cds.billable_annual || {};
+            const inTuit = Number(bill.tuition_in_state || 0);
+            const outTuit = Number(bill.tuition_out_of_state || 0);
+            const fees = Number(bill.required_fees || 0);
+            const room = Number(bill.room_and_board || 0);
+
+            document.getElementById('profInTuition').textContent = formatCurrency(inTuit);
+            document.getElementById('profInFees').textContent = formatCurrency(fees);
+            document.getElementById('profInRoom').textContent = formatCurrency(room);
+            document.getElementById('profInBillableTotal').textContent = (inTuit && room) ? formatCurrency(inTuit + fees + room) : '--';
+
+            document.getElementById('profOutTuition').textContent = formatCurrency(outTuit);
+            document.getElementById('profOutFees').textContent = formatCurrency(fees);
+            document.getElementById('profOutRoom').textContent = formatCurrency(room);
+            document.getElementById('profOutBillableTotal').textContent = (outTuit && room) ? formatCurrency(outTuit + fees + room) : '--';
 
             const outcomes = cds.outcomes || {};
-            document.getElementById('profRetention').textContent = outcomes.first_year_retention_pct ? `${outcomes.first_year_retention_pct.toFixed(1)}%` : '--';
-            document.getElementById('prof4YrGrad').textContent = outcomes.grad_rate_4yr_pct ? `${outcomes.grad_rate_4yr_pct.toFixed(1)}%` : '--';
-            document.getElementById('prof6YrGrad').textContent = outcomes.grad_rate_6yr_pct ? `${outcomes.grad_rate_6yr_pct.toFixed(1)}%` : '--';
+            document.getElementById('profRetention').textContent = outcomes.first_year_retention_pct ? `${Number(outcomes.first_year_retention_pct).toFixed(1)}%` : '--';
+            document.getElementById('prof4YrGrad').textContent = outcomes.grad_rate_4yr_pct ? `${Number(outcomes.grad_rate_4yr_pct).toFixed(1)}%` : '--';
+            document.getElementById('prof6YrGrad').textContent = outcomes.grad_rate_6yr_pct ? `${Number(outcomes.grad_rate_6yr_pct).toFixed(1)}%` : '--';
             document.getElementById('profStudentFacultyRatio').textContent = outcomes.student_to_faculty_ratio || '--';
 
-            // Video & Map
             const videoContainer = document.getElementById('videoContainer');
             const videoIframe = document.getElementById('profileVideo');
             if (data.videoUrl && data.videoUrl.trim() !== '') {
@@ -1584,7 +1639,6 @@
                 mapFrame.src = `https://maps.google.com/maps?q=${query}&t=&z=15&ie=UTF8&iwloc=&output=embed`;
             }
 
-            // Photo Gallery
             const gallery = document.getElementById('profileGallery');
             [data.photo1, data.photo2, data.photo3].forEach(imgSrc => {
                 if (imgSrc && imgSrc.trim() !== '') {
@@ -1615,9 +1669,15 @@
 
         function setAllWeights(val) {
             if (val === "") return;
-            const weightInt = parseInt(val);
-            metricsList.forEach(m => metricWeights[m.id] = weightInt);
+            if (val === "equal") {
+                const equalVal = Math.round(100 / Math.max(metricsList.length, 1));
+                metricsList.forEach(m => metricWeights[m.id] = equalVal);
+            } else {
+                const weightInt = parseInt(val, 10);
+                metricsList.forEach(m => metricWeights[m.id] = weightInt);
+            }
             if (activeMetricId) openMetricDrawer(activeMetricId);
+            renderMetricFilterCheckboxes();
             calculateRankings();
             renderTable();
             document.getElementById('setAllSelect').value = "";
@@ -1625,7 +1685,7 @@
 
         function resetMetricsToDefault() {
             metricsList.forEach(m => {
-                metricWeights[m.id] = 3;
+                metricWeights[m.id] = defaultWeightsMap[m.id] !== undefined ? Number(defaultWeightsMap[m.id]) : 10;
                 metricReversals[m.id] = false;
             });
             hiddenSchools.clear();
@@ -1653,15 +1713,21 @@
             const m = metricsList.find(item => item.id === metricId);
             if (!m) return;
 
-            const helpText = metricsHelpMap[m.id] || metricsHelpMap[m.id.toLowerCase()] || 'No metric description available.';
-            const currentWeightVal = metricWeights[m.id] !== undefined ? metricWeights[m.id] : 3;
+            const helpText = metricsHelpMap[m.id] || 'No metric description available.';
+            const currentWeightVal = metricWeights[m.id] !== undefined ? metricWeights[m.id] : 10;
+            const defaultWeightVal = defaultWeightsMap[m.id] !== undefined ? defaultWeightsMap[m.id] : 10;
             const isReversed = Boolean(metricReversals[m.id]);
+
+            const visibleMetrics = metricsList.filter(item => !hiddenMetrics.has(item.id));
+            const totalW = visibleMetrics.reduce((sum, item) => sum + (metricWeights[item.id] ?? 0), 0);
+            const sharePct = totalW > 0 ? Math.round((currentWeightVal / totalW) * 100) : 0;
 
             const drawer = document.getElementById('metricDrawer');
             document.getElementById('metricDrawerTitle').innerHTML = `<span><i class="fas fa-sliders-h" style="margin-right: 8px;"></i>${m.name} Settings & Info</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeMetricDrawer()"></i>`;
             document.getElementById('metricDrawerDesc').textContent = helpText;
+            document.getElementById('drawerDefaultWeightText').textContent = `${defaultWeightVal}%`;
             document.getElementById('drawerWeightSlider').value = currentWeightVal;
-            document.getElementById('drawerWeightText').textContent = importanceMap[currentWeightVal].label;
+            document.getElementById('drawerWeightText').textContent = `${currentWeightVal} (${sharePct}% of active total)`;
             document.getElementById('drawerReverseCheck').checked = isReversed;
 
             drawer.classList.add('open');
@@ -1675,9 +1741,15 @@
 
         function handleDrawerWeightChange(val) {
             if (!activeMetricId) return;
-            const weightInt = parseInt(val);
+            const weightInt = parseInt(val, 10);
             metricWeights[activeMetricId] = weightInt;
-            document.getElementById('drawerWeightText').textContent = importanceMap[weightInt].label;
+
+            const visibleMetrics = metricsList.filter(item => !hiddenMetrics.has(item.id));
+            const totalW = visibleMetrics.reduce((sum, item) => sum + (metricWeights[item.id] ?? 0), 0);
+            const sharePct = totalW > 0 ? Math.round((weightInt / totalW) * 100) : 0;
+
+            document.getElementById('drawerWeightText').textContent = `${weightInt} (${sharePct}% of active total)`;
+            renderMetricFilterCheckboxes();
             calculateRankings();
             renderTable();
         }
@@ -1689,7 +1761,7 @@
             renderTable();
         }
 
-        function showDetail(schoolName, metricName, grade, encodedDetail, element) {
+        function showDetail(schoolName, metricName, scoreVal, encodedDetail, element) {
             document.querySelectorAll('.score').forEach(el => el.classList.remove('active-cell'));
             element.classList.add('active-cell');
             closeSchoolDrawer();
@@ -1699,9 +1771,9 @@
 
             const drawer = document.getElementById('detailDrawer');
             const profileObj = profilesData[schoolName.toLowerCase()];
-            const officialName = profileObj ? profileObj.displayName : schoolName;
+            const headerTitle = profileObj ? profileObj.fullTitle : schoolName;
 
-            document.getElementById('drawerTitle').innerHTML = `<span>${officialName} — ${metricName} (Grade: ${grade})</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeDetailDrawer()"></i>`;
+            document.getElementById('drawerTitle').innerHTML = `<span>${headerTitle} — ${metricName} (Score: ${scoreVal}/5)</span> <i class="fas fa-times" style="cursor: pointer;" onclick="closeDetailDrawer()"></i>`;
             document.getElementById('drawerText').textContent = decodeURIComponent(encodedDetail);
             drawer.classList.add('open');
             drawer.scrollIntoView({ behavior: 'smooth', block: 'nearest' });
@@ -1713,25 +1785,42 @@
         }
 
         function calculateRankings() {
-            const gradeValues = { 'A': 10, 'B': 8, 'C': 6, 'D': 4, 'F': 2 };
             const visibleMetrics = metricsList.filter(m => !hiddenMetrics.has(m.id));
-            
             let totalWeight = 0;
-            visibleMetrics.forEach(m => totalWeight += importanceMap[metricWeights[m.id] !== undefined ? metricWeights[m.id] : 3].weight);
+            visibleMetrics.forEach(m => {
+                totalWeight += (metricWeights[m.id] !== undefined ? Number(metricWeights[m.id]) : 0);
+            });
+
+            const summaryEl = document.getElementById('activeWeightsSummary');
+            if (summaryEl) {
+                if (totalWeight > 0) {
+                    summaryEl.textContent = visibleMetrics.map(m => {
+                        const pct = Math.round(((metricWeights[m.id] ?? 0) / totalWeight) * 100);
+                        return `${m.name}: ${pct}%`;
+                    }).join(' • ');
+                } else {
+                    summaryEl.textContent = 'All active weights set to 0';
+                }
+            }
 
             const results = schools.map(school => {
-                let score = 0, dealbreakerFailed = false;
+                let weightedSum = 0;
                 for (const m of visibleMetrics) {
-                    const metric = m.id;
-                    let grade = school.grades[metric] || 'C';
-                    if (metricReversals[metric]) grade = {'A':'F', 'B':'D', 'C':'C', 'D':'B', 'F':'A'}[grade] || grade;
-                    const sliderVal = metricWeights[metric] !== undefined ? metricWeights[metric] : 3;
-                    if (sliderVal === 4 && (grade === 'D' || grade === 'F')) dealbreakerFailed = true;
-                    score += (gradeValues[grade] || 6) * (totalWeight > 0 ? importanceMap[sliderVal].weight / totalWeight : 0);
+                    const effectiveScore = getEffectiveScore(school.ratings[m.id], m.id);
+                    const w = metricWeights[m.id] !== undefined ? Number(metricWeights[m.id]) : 0;
+                    weightedSum += effectiveScore * w;
                 }
-                if (dealbreakerFailed) score *= 0.2;
-                return { name: school.fullName, displayName: school.displayName, score: ((score / 10) * 100).toFixed(1), dealbreakerFailed };
-            }).sort((a, b) => b.score - a.score);
+                const weightedAvg = totalWeight > 0 ? (weightedSum / totalWeight) : 0;
+                const pctScore = ((weightedAvg / 5) * 100).toFixed(1);
+                return {
+                    name: school.fullName,
+                    mascot: school.mascot,
+                    displayName: school.displayName,
+                    fullTitle: school.fullTitle,
+                    weightedAvg: weightedAvg.toFixed(2),
+                    score: pctScore
+                };
+            }).sort((a, b) => parseFloat(b.weightedAvg) - parseFloat(a.weightedAvg));
 
             currentCalculatedRankings = results.map((res, idx) => ({ rank: idx + 1, ...res }));
             const visibleResults = currentCalculatedRankings.filter(r => !hiddenSchools.has(r.name));
@@ -1739,20 +1828,26 @@
             const container = document.getElementById('rankingList');
             if (!container) return;
             container.classList.remove('flash-update');
-            void container.offsetWidth; 
-            container.innerHTML = visibleResults.length === 0 ? `<div style="font-size: 13px; color: #666; text-align: center; padding: 10px;">All schools are currently hidden.</div>` : '';
+            void container.offsetWidth;
+            container.innerHTML = visibleResults.length === 0
+                ? `<div style="font-size: 13px; color: #666; text-align: center; padding: 10px;">All schools are currently hidden.</div>`
+                : '';
             
             visibleResults.forEach((res) => {
                 const div = document.createElement('div');
                 div.className = 'ranking-item';
-                const warningBadge = res.dealbreakerFailed ? `<span style="font-size: 11px; background: #fce8e6; color: #c5221f; padding: 2px 6px; border-radius: 4px; font-weight: 600; margin-left: 8px;"><i class="fas fa-exclamation-triangle"></i> Dealbreaker Failed</span>` : '';
-                
-                const profileObj = profilesData[res.name.toLowerCase()];
-                const officialName = profileObj ? profileObj.displayName : res.displayName;
-
-                div.innerHTML = `<span class="ranking-position">${res.rank}</span>
-                    <span class="ranking-school" style="cursor: pointer;" onclick="openSchoolDrawer('${res.name.replace(/'/g, "\\'")}')">${officialName} ${warningBadge} <i class="fas fa-info-circle" style="font-size: 12px; color: #0066cc; margin-left: 6px;"></i></span>
-                    <span class="ranking-score">${res.score}%</span>`;
+                div.innerHTML = `
+                    <span class="ranking-position">#${res.rank}</span>
+                    <span class="ranking-school" style="cursor: pointer;" onclick="openSchoolDrawer('${res.name.replace(/'/g, "\\'")}')">
+                        <span>${res.fullTitle}</span>
+                        <span style="font-size: 12px; font-weight: 500; color: #666;">(${res.name})</span>
+                        <i class="fas fa-info-circle" style="font-size: 12px; color: #0066cc;"></i>
+                    </span>
+                    <div class="ranking-score-group">
+                        <div class="ranking-score">${res.weightedAvg} / 5.00</div>
+                        <div class="ranking-subscore">${res.score}% match</div>
+                    </div>
+                `;
                 container.appendChild(div);
             });
             container.classList.add('flash-update');
@@ -1760,7 +1855,7 @@
 
         function setupListeners() {
             const flipBtn = document.getElementById('flipAxisBtn');
-            if(flipBtn) flipBtn.addEventListener('click', () => { isAxisFlipped = !isAxisFlipped; renderTable(); });
+            if (flipBtn) flipBtn.addEventListener('click', () => { isAxisFlipped = !isAxisFlipped; renderTable(); });
 
             document.querySelectorAll('.tab').forEach(tab => {
                 tab.addEventListener('click', function() {
