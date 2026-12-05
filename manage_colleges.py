@@ -49,7 +49,7 @@ def get_metric_keys(data):
     for entry in data.get("school_ratings", {}).values():
         if entry.get("ratings"):
             return list(entry["ratings"].keys())
-    return ["Academics", "Campus & Town", "Outdoors", "Weather", "Spirit & Social", "Access & Culture"]
+    return ["Biochem / Bio", "Env. Engineering", "Campus & Town", "Outdoors", "Weather", "Spirit & Social", "Access & Culture"]
 
 
 def resolve_school(data, query):
@@ -325,6 +325,7 @@ def edit_school_facts_interactive(data, school_query=None):
             fields = [
                 (acad, "carnegie_classification", "Carnegie Classification"),
                 (acad, "biology_and_pre_med", "Biology & Pre-Med"),
+                (acad, "environmental_engineering", "Environmental Engineering"),
                 (acad, "flagship_programs", "Flagship Programs"),
             ]
         elif sec == "4":
@@ -337,6 +338,7 @@ def edit_school_facts_interactive(data, school_query=None):
                 (links, "official", "Official Site URL"),
                 (links, "admissions", "Admissions URL"),
                 (links, "bio_dept", "Biochem/Bio Dept URL"),
+                (links, "env_eng_dept", "Env. Engineering Dept URL"),
             ]
         elif sec == "5":
             fields = [
@@ -425,12 +427,14 @@ def add_school_interactive(data):
             "academics": {
                 "carnegie_classification": "R1 Doctoral University",
                 "biology_and_pre_med": "",
+                "environmental_engineering": "",
                 "flagship_programs": "Biochemistry",
             },
             "links": {
                 "official": "",
                 "admissions": "",
                 "bio_dept": "",
+                "env_eng_dept": "",
             },
         },
         "cost_notes": "",

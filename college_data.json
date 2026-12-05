@@ -1,6 +1,7 @@
 {
   "metrics_descriptions": {
-    "Academics": "Biochemistry and biosciences strength, R1 research funding, early undergrad wet-lab access, hospital/biotech proximity, plus intro STEM support and retention.",
+    "Biochem / Bio": "Biochemistry and biosciences strength, R1 research funding, early undergrad wet-lab access, hospital/biotech proximity, plus intro STEM support and retention.",
+    "Env. Engineering": "Dedicated Environmental Engineering strength: strongly prioritizes a standalone ABET-accredited B.S. in Environmental Engineering over a Civil Engineering concentration, plus national ranking, water/air/remediation labs, undergrad research, and major access.",
     "Campus & Town": "Walkable, cohesive college-town feel, campus beauty and cleanliness, green space, modern facilities, and student-centered main street vs. big-city sprawl.",
     "Outdoors": "Immediate access to outdoor recreation (hiking, skiing/snowboarding, lakes, rivers, beaches) within a short drive or ride.",
     "Weather": "Count of pleasant, comfortable outdoor days during the core Sept–May academic year, penalizing extreme heat, heavy rain, or harsh winters.",
@@ -8,7 +9,8 @@
     "Access & Culture": "Travel logistics back to San Diego/Carlsbad (nonstop flights, airport-to-campus transit, drive time, holiday airfare) paired with regional cultural familiarity."
   },
   "default_weights": {
-    "Academics": 30,
+    "Biochem / Bio": 30,
+    "Env. Engineering": 30,
     "Campus & Town": 25,
     "Spirit & Social": 20,
     "Outdoors": 10,
@@ -18,7 +20,8 @@
   "school_ratings": {
     "UA": {
       "ratings": {
-        "Academics": 5,
+        "Biochem / Bio": 5,
+        "Env. Engineering": 4,
         "Campus & Town": 4,
         "Outdoors": 3,
         "Weather": 4,
@@ -26,7 +29,8 @@
         "Access & Culture": 5
       },
       "details": {
-        "Academics": "AAU R1 powerhouse ($1B+ research) with BIO5 Institute, paid UBRP wet-lab pipelines, adjacent Banner teaching hospital, THINK TANK drop-in tutoring, and flexible pivots across Biochem, MCB, and Physiology (83.0% retention).",
+        "Biochem / Bio": "AAU R1 powerhouse ($1B+ research) with BIO5 Institute, paid UBRP wet-lab pipelines, adjacent Banner teaching hospital, THINK TANK drop-in tutoring, and flexible pivots across Biochem, MCB, and Physiology (83.0% retention).",
+        "Env. Engineering": "ABET-accredited B.S. in Environmental Engineering (U.S. News #35 grad Env. Eng.) housed in Chemical & Environmental Engineering, featuring the WEST water-reuse center, NIEHS Superfund Research Center, ALEC, and >90% engineering undergrad research participation.",
         "Campus & Town": "Cohesive historic red-brick campus anchored by the palm-lined Mall and Catalina Mountain views, flowing directly into Main Gate Square and the streetcar to 4th Ave inside a 1M metro.",
         "Outdoors": "Great desert hiking and mountain biking in Sabino Canyon and the Catalina foothills plus 9,000-ft Mount Lemmon 1 hour away, though landlocked with no coast or major lakes.",
         "Weather": "Crisp, sunny 65–85°F weather from October through April, penalized slightly by 95–105°F heat in September and May.",
@@ -36,7 +40,8 @@
     },
     "CSU": {
       "ratings": {
-        "Academics": 4,
+        "Biochem / Bio": 4,
+        "Env. Engineering": 5,
         "Campus & Town": 5,
         "Outdoors": 5,
         "Weather": 3,
@@ -44,7 +49,8 @@
         "Access & Culture": 3
       },
       "details": {
-        "Academics": "Strong R1 Biochemistry & Molecular Biology and infectious disease labs next to the CDC, supported by Key Learning Communities and TILT STEM tutoring (84.0% retention), though without an on-campus human hospital.",
+        "Biochem / Bio": "Strong R1 Biochemistry & Molecular Biology and infectious disease labs next to the CDC, supported by Key Learning Communities and TILT STEM tutoring (84.0% retention), though without an on-campus human hospital.",
+        "Env. Engineering": "ABET-accredited B.S. in Environmental Engineering (U.S. News ~#38–45 Env. Eng., #37 Civil) anchored by CSU's renowned 45,000 sq ft Hydraulics Lab fed by Horsetooth Reservoir, Water Quality Lab, and Water TAP stormwater testing center.",
         "Campus & Town": "Gold-standard college town: flat, ultra-bikeable campus centered on the tree-lined Oval and sleek new biology/chemistry buildings flowing directly into walkable Old Town Fort Collins.",
         "Outdoors": "Immediate foothill hiking/MTB trails, Horsetooth Reservoir paddleboarding, Poudre Canyon rafting, and ~1.5-hour access to Rocky Mountain skiing.",
         "Weather": "300 days of sunshine and crisp autumn/spring stretches, balanced by cold winter temperatures and periodic snowstorms from November through April.",
@@ -54,7 +60,8 @@
     },
     "SDSU": {
       "ratings": {
-        "Academics": 3,
+        "Biochem / Bio": 3,
+        "Env. Engineering": 3,
         "Campus & Town": 3,
         "Outdoors": 4,
         "Weather": 5,
@@ -62,7 +69,8 @@
         "Access & Culture": 5
       },
       "details": {
-        "Academics": "Carnegie R1 (2025) with 91.0% retention, mandatory small TA recitations, and unmatched proximity to San Diego's biotech hub, held back by Cal State impacted-major rigidity and high 24:1 student-to-faculty ratio.",
+        "Biochem / Bio": "Carnegie R1 (2025) with 91.0% retention, mandatory small TA recitations, and unmatched proximity to San Diego's biotech hub, held back by Cal State impacted-major rigidity and high 24:1 student-to-faculty ratio.",
+        "Env. Engineering": "ABET-accredited B.S. in Environmental Engineering (120 units) with the Biomass Engineering Lab, One Water Lab (OWL), and Joint SDSU–UCSD PhD ties, tempered by impacted pre-major GPA/coursework gates (2.7+ GPA, C or better in core STEM) and smaller research scale.",
         "Campus & Town": "Handsome Spanish Mission Revival core around Hepner Hall and South Campus Plaza with direct trolley access, but overall feels like a dense, hilly mesa campus ringed by parking structures and I-8.",
         "Outdoors": "Year-round Pacific Ocean surfing, Mission Bay paddleboarding, coastal cliffs, and Mission Trails canyon hiking/MTB 15–20 minutes away, without alpine mountains nearby.",
         "Weather": "Unmatched 70–75°F coastal sunshine throughout virtually the entire Sept–May academic year.",
@@ -72,7 +80,8 @@
     },
     "UofSC": {
       "ratings": {
-        "Academics": 4,
+        "Biochem / Bio": 4,
+        "Env. Engineering": 1,
         "Campus & Town": 4,
         "Outdoors": 2,
         "Weather": 3,
@@ -80,7 +89,8 @@
         "Access & Culture": 1
       },
       "details": {
-        "Academics": "ASBMB-accredited Biochemistry, $3k Magellan Scholar research grants, highest freshman retention on the list (92.0%), and renowned University 101 / SI support, balanced against a smaller regional biotech footprint.",
+        "Biochem / Bio": "ASBMB-accredited Biochemistry, $3k Magellan Scholar research grants, highest freshman retention on the list (92.0%), and renowned University 101 / SI support, balanced against a smaller regional biotech footprint.",
+        "Env. Engineering": "Penalized for having no standalone Environmental Engineering B.S.: only an Environmental Engineering concentration inside the Civil Engineering B.S.E. (U.S. News #73 Civil), though it offers ~7,500 sq ft of environmental labs and Magellan Scholar grants.",
         "Campus & Town": "Classic oak-lined brick Horseshoe quad blended with modern science facilities and walkable access to Five Points and the Vista inside mid-sized downtown Columbia.",
         "Outdoors": "Congaree National Park and Lake Murray boating/paddleboarding nearby, but flat terrain with beaches and Blue Ridge foothills roughly 2 hours away.",
         "Weather": "Mild winters and pleasant spring/fall stretches, offset by high late-summer humidity and occasional heavy rain.",
@@ -90,7 +100,8 @@
     },
     "UofU": {
       "ratings": {
-        "Academics": 5,
+        "Biochem / Bio": 5,
+        "Env. Engineering": 2,
         "Campus & Town": 3,
         "Outdoors": 5,
         "Weather": 2,
@@ -98,7 +109,8 @@
         "Access & Culture": 3
       },
       "details": {
-        "Academics": "AAU R1 powerhouse with massive NIH funding (Huntsman, ARUP Labs), on-campus U of U Health teaching hospital, and paid UROP bench spots (87.0% retention), tempered by a tough intro Chemistry weed-out sequence.",
+        "Biochem / Bio": "AAU R1 powerhouse with massive NIH funding (Huntsman, ARUP Labs), on-campus U of U Health teaching hospital, and paid UROP bench spots (87.0% retention), tempered by a tough intro Chemistry weed-out sequence.",
+        "Env. Engineering": "Penalized for having no standalone Environmental Engineering B.S.: only an Environmental emphasis inside the Civil Engineering B.S. (requiring core structures/transportation/geotech; U.S. News #68 Civil), despite modernized Layton labs, the WHAM lab, and UROP funding.",
         "Campus & Town": "Dramatic Wasatch foothills backdrop with modern science complexes and TRAX light rail on campus, pulled down by a hilly, sprawling layout and no adjacent walkable college-town main street.",
         "Outdoors": "Unbeatable 30–40 minute access to world-class Wasatch ski resorts (Alta, Snowbird, Brighton) and immediate canyon hiking and mountain biking trails right behind campus.",
         "Weather": "Sunny fall and spring shoulder seasons, offset by cold snowy winters and periodic Salt Lake valley winter air inversions.",
@@ -108,7 +120,8 @@
     },
     "OSU": {
       "ratings": {
-        "Academics": 4,
+        "Biochem / Bio": 4,
+        "Env. Engineering": 4,
         "Campus & Town": 4,
         "Outdoors": 5,
         "Weather": 1,
@@ -116,7 +129,8 @@
         "Access & Culture": 2
       },
       "details": {
-        "Academics": "Dedicated R1 Biochemistry & Biophysics department (Linus Pauling Institute), standout College of Science advising, and the Mole Hole drop-in chemistry tutoring hub (85.0% retention), though without an on-campus medical center.",
+        "Biochem / Bio": "Dedicated R1 Biochemistry & Biophysics department (Linus Pauling Institute), standout College of Science advising, and the Mole Hole drop-in chemistry tutoring hub (85.0% retention), though without an on-campus medical center.",
+        "Env. Engineering": "ABET-accredited B.S. (and Honors B.S.) in Environmental Engineering inside the joint School of Chemical, Biological, & Environmental Engineering (CBEE; U.S. News ~#42–43 Civil), featuring the Clean Water Technology Initiative REU, Membrane Water Treatment Lab, and Environmental Molecular Biology Lab.",
         "Campus & Town": "Textbook small, safe, bike-friendly Pacific Northwest college town (Corvallis) with cohesive red-brick Georgian architecture and old-growth trees, though interiors feel older and smaller than Fort Collins.",
         "Outdoors": "Lush McDonald-Dunn trail network minutes from campus, 1 hour west to the Oregon Coast, and ~1.5 hours east to Cascade skiing and waterfalls.",
         "Weather": "Lush green spring and early fall, penalized heavily by persistent gray skies, drizzle, and cool rain from November through April.",
@@ -126,7 +140,8 @@
     },
     "ASU": {
       "ratings": {
-        "Academics": 3,
+        "Biochem / Bio": 3,
+        "Env. Engineering": 5,
         "Campus & Town": 3,
         "Outdoors": 1,
         "Weather": 3,
@@ -134,7 +149,8 @@
         "Access & Culture": 5
       },
       "details": {
-        "Academics": "Broad R1 life-science majors and gleaming Biodesign Institute labs (87.3% retention), though massive 300–400+ intro STEM lecture halls and an off-campus Scottsdale medical partner require extra self-advocacy.",
+        "Biochem / Bio": "Broad R1 life-science majors and gleaming Biodesign Institute labs (87.3% retention), though massive 300–400+ intro STEM lecture halls and an off-campus Scottsdale medical partner require extra self-advocacy.",
+        "Env. Engineering": "Highest-ranked program on the list: ABET-accredited B.S.E. in Environmental Engineering (U.S. News #17 grad Env. Eng., #9 public) in Fulton's School of Sustainable Engineering, with PFAS/water remediation and air quality labs plus a required practical internship or research experience.",
         "Campus & Town": "Spotless, modern resort-like core with car-free palm-lined pedestrian malls and Mill Avenue right across the street, held back by mega-campus scale inside the 5M Phoenix metro sprawl.",
         "Outdoors": "Urban desert hikes (Camelback, Papago) and Tempe Town Lake paddling, with major alpine mountains/skiing 3+ hours away in Flagstaff.",
         "Weather": "Ideal sunny winters (Nov–March), penalized by extreme 100–110°F heat lingering deep into September/October and returning by late April.",
@@ -169,12 +185,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity - AAU Member)",
           "biology_and_pre_med": "BIO5 Institute heavy-hitter; interdisciplinary Biochemistry and Molecular/Cellular Biology labs, over $1B in research spending, and paid UBRP undergrad research.",
+          "environmental_engineering": "ABET-accredited B.S. in Environmental Engineering (Chemical & Environmental Engineering dept., U.S. News #35 grad Env. Eng.) featuring the WEST water-reuse center, NIEHS Superfund Research Center, and ALEC.",
           "flagship_programs": "Biochemistry, Molecular & Cellular Biology, Physiology, Optical Sciences, Pharmacy."
         },
         "links": {
           "official": "https://www.arizona.edu",
           "admissions": "https://admissions.arizona.edu",
           "bio_dept": "https://cbc.arizona.edu/undergraduate-studies/biochemistry",
+          "env_eng_dept": "https://engineering.arizona.edu/majors/environmental",
           "housing": "https://housing.arizona.edu/",
           "tuition": "https://financialaid.arizona.edu/cost/overview"
         }
@@ -238,12 +256,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity)",
           "biology_and_pre_med": "Strong R1 Biochemistry & Molecular Biology, Microbiology, and infectious disease labs adjacent to the CDC with hands-on undergrad lab access.",
+          "environmental_engineering": "ABET-accredited B.S. in Environmental Engineering (Dept. of Civil & Environmental Engineering) backed by the 45,000 sq ft Foothills Hydraulics Lab, Water Quality Lab, and Water TAP stormwater center.",
           "flagship_programs": "Biochemistry & Molecular Biology, Microbiology, Biomedical Sciences, Veterinary Medicine."
         },
         "links": {
           "official": "https://www.colostate.edu",
           "admissions": "https://admissions.colostate.edu",
           "bio_dept": "https://www.bmb.colostate.edu/",
+          "env_eng_dept": "https://admissions.colostate.edu/programs/environmental-engineering/",
           "housing": "https://housing.colostate.edu/",
           "tuition": "https://thehub.colostate.edu/billing-payments/tuition-and-fees/"
         }
@@ -307,12 +327,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity)",
           "biology_and_pre_med": "Leverages San Diego’s biotech hub (Torrey Pines Mesa / Sorrento Valley) for local industry internships and lab access.",
+          "environmental_engineering": "ABET-accredited B.S. in Environmental Engineering (CCEE dept., impacted pre-major requiring 2.7+ GPA and C or better in core math/chem/physics) with Biomass Engineering and One Water Lab (OWL) facilities.",
           "flagship_programs": "Cell & Molecular Biology, Biochemistry, Microbiology (CLS Emphasis), Public Health, Nursing."
         },
         "links": {
           "official": "https://www.sdsu.edu",
           "admissions": "https://admissions.sdsu.edu",
           "bio_dept": "https://biology.sdsu.edu/bachelors-programs/",
+          "env_eng_dept": "https://www.sdsu.edu/programs/environmental-engineering",
           "housing": "https://housing.sdsu.edu/",
           "tuition": "https://sacd.sdsu.edu/financial-aid/financial-aid/eligibility/cost-of-attendance/cost-of-attendance-tables"
         }
@@ -376,12 +398,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity)",
           "biology_and_pre_med": "ASBMB-accredited Biochemistry & Molecular Biology, $3k Magellan Scholar undergraduate research grants, and active pre-health advising.",
+          "environmental_engineering": "Environmental Engineering concentration within the ABET-accredited Civil Engineering B.S.E. (no standalone Env. Eng. B.S.), plus ~7,500 sq ft of environmental/waste-to-value/aerosol labs and Magellan research grants.",
           "flagship_programs": "Biochemistry & Molecular Biology, Biological Sciences, International Business, Nursing."
         },
         "links": {
           "official": "https://sc.edu",
           "admissions": "https://sc.edu/admissions/",
           "bio_dept": "https://sc.edu/study/majors_and_degrees/biochemistry-and-molecular-biology-bs.php",
+          "env_eng_dept": "https://sc.edu/study/colleges_schools/engineering_and_computing/departments/civil_and_environmental_engineering/",
           "housing": "https://www.sc.edu/about/offices_and_divisions/housing/index.php",
           "tuition": "https://www.sc.edu/admissions/tuition-and-aid/index.php"
         }
@@ -445,12 +469,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity - AAU Member)",
           "biology_and_pre_med": "Strong human genetics and biochemistry labs with direct NIH research ties to Huntsman Cancer Institute, ARUP Labs, and U of U Health.",
+          "environmental_engineering": "Environmental emphasis within the ABET-accredited B.S. in Civil Engineering (no standalone Env. Eng. B.S.), featuring renovated Layton Building environmental labs, the WHAM water-microbiology lab, and UROP research.",
           "flagship_programs": "Biochemistry, Human Genetics, Biomedical Engineering, Medical Laboratory Science."
         },
         "links": {
           "official": "https://www.utah.edu",
           "admissions": "https://www.utah.edu/future-students/",
           "bio_dept": "https://www.biology.utah.edu/undergraduate-biology-degree-options/",
+          "env_eng_dept": "https://www.civil.utah.edu/",
           "housing": "https://www.housing.utah.edu/",
           "tuition": "https://bursar.utah.edu/undergraduate-tuition/"
         }
@@ -514,12 +540,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity)",
           "biology_and_pre_med": "Dedicated Biochemistry & Biophysics department housing the Linus Pauling Institute, strong federal research grants, and BioHealth Sciences pre-clinical tracks.",
+          "environmental_engineering": "ABET-accredited B.S. and Honors B.S. in Environmental Engineering inside CBEE (School of Chemical, Biological, & Environmental Engineering), featuring Clean Water Technology Initiative REUs and Membrane/Molecular water labs.",
           "flagship_programs": "Biochemistry & Biophysics, BioHealth Sciences, Forestry, Oceanography."
         },
         "links": {
           "official": "https://oregonstate.edu",
           "admissions": "https://admissions.oregonstate.edu",
           "bio_dept": "https://biochem.oregonstate.edu/",
+          "env_eng_dept": "https://engineering.oregonstate.edu/academics/programs/environmental-engineering",
           "housing": "https://uhds.oregonstate.edu/",
           "tuition": "https://admissions.oregonstate.edu/cost-and-aid"
         }
@@ -583,12 +611,14 @@
         "academics": {
           "carnegie_classification": "R1 Doctoral University (Very High Research Activity)",
           "biology_and_pre_med": "Biodesign Institute engine; modern molecular/biomedical research facilities and direct health-tech pipelines in the Phoenix metro.",
+          "environmental_engineering": "ABET-accredited B.S.E. in Environmental Engineering (U.S. News #17 grad Env. Eng., #9 public) in Fulton's School of Sustainable Engineering, with PFAS/water remediation labs and required practical internship or research.",
           "flagship_programs": "Biological Sciences, Biochemistry, Biomedical Engineering, Medical Laboratory Science."
         },
         "links": {
           "official": "https://www.asu.edu",
           "admissions": "https://yourfuture.asu.edu/",
           "bio_dept": "https://degrees.asu.edu/bachelors/major/ASU00/LABSCBS/biological-sciences",
+          "env_eng_dept": "https://degrees.asu.edu/bachelors/major/ASU00/ESEVEBSE/environmental-engineering",
           "housing": "https://housing.asu.edu/",
           "tuition": "https://tuition.asu.edu/"
         }
