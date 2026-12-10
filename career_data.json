@@ -1,0 +1,557 @@
+{
+  "meta": {
+    "title": "Biochem vs. Env. Engineering: San Diego & SoCal Career Guide",
+    "region": "San Diego & Southern California",
+    "last_updated": "2026-12-05"
+  },
+  "tldr_cards": [
+    {
+      "track": "biochem",
+      "title": "Biochemistry (B.S.)",
+      "tagline": "The Pre-Health & Biotech 'Swiss Army Knife'",
+      "bullets": [
+        "<strong>Best for:</strong> Biotech R&D, Field Applications (FAS), PA, CRNA, Perfusionist, or Med School / Dermatology.",
+        "<strong>Post-B.S. Reality:</strong> Standalone B.S. bench roles often cap around ~$85k–$115k; top pay ($150k–$340k+) usually requires a funded Ph.D. ($0 tuition) or clinical grad school (2–8 yrs).",
+        "<strong>Academic Style:</strong> Heavy Organic Chem, Biochem & pathway memorization + indoor wet-lab precision."
+      ]
+    },
+    {
+      "track": "env_eng",
+      "title": "Environmental Engineering (B.S.)",
+      "tagline": "Terminal 4-Year Degree ($0 Mandatory Grad School)",
+      "bullets": [
+        "<strong>Best for:</strong> Water treatment & desalination (Pure Water SD), remediation, clean energy infrastructure, or biotech EHS.",
+        "<strong>Post-B.S. Reality:</strong> Hired straight out of college at ~$80k–$102k and scales to $150k–$220k+ through paid experience and a PE / CIH license—no grad debt.",
+        "<strong>Academic Style:</strong> Higher math (Calc III, DiffEq, Fluid Mechanics) with very light flashcard memorization + 40%–60% active site visits."
+      ]
+    }
+  ],
+  "freshman_overlap": {
+    "headline": "Freshman Overlap Rule: Keep Both Doors Open in Year 1",
+    "summary": "Take Calculus I–II, Calculus-Based Physics I–II, and General Chemistry I–II in Freshman year. That single sequence satisfies both Biochemistry and Environmental Engineering—you only specialize in Year 2.",
+    "shared_year_1": [
+      "Calculus I & II",
+      "Calculus-Based Physics I & II (w/ Labs)",
+      "General Chemistry I & II (w/ Labs)"
+    ],
+    "biochem_year_2_pivot": [
+      "Organic Chemistry I & II (w/ Labs)",
+      "Cell & Molecular Biology",
+      "Undergraduate Wet-Lab or Clinical Hours"
+    ],
+    "env_eng_year_2_pivot": [
+      "Multivariable Calc (Calc III) & Differential Equations",
+      "Statics & Fluid Mechanics",
+      "Intro Water / Environmental Engineering"
+    ]
+  },
+  "four_year_plans": {
+    "biochem": [
+      {
+        "year": "Year 1: Freshman",
+        "theme": "Core Science Base",
+        "classes": [
+          "General Chemistry I & II (with Labs)",
+          "Calculus I & II",
+          "Introductory Biology I & II",
+          "General Education & Writing"
+        ],
+        "milestone": "Build a 3.5+ GPA base and explore faculty research labs."
+      },
+      {
+        "year": "Year 2: Sophomore",
+        "theme": "Organic Chem & Cell Bio",
+        "classes": [
+          "Organic Chemistry I & II (with Labs)",
+          "Cell Biology & Genetics",
+          "General Physics I & II",
+          "Intro Statistics / Biostatistics"
+        ],
+        "milestone": "Join a wet-lab (pipetting, PCR, cell culture) or start clinical hours."
+      },
+      {
+        "year": "Year 3: Junior",
+        "theme": "Biochemistry Core",
+        "classes": [
+          "Biochemistry I & II (Metabolism & Proteins)",
+          "Biochemical Methods & Instrumentation Lab",
+          "Analytical Chemistry & Microbiology"
+        ],
+        "milestone": "Summer San Diego biotech internship, research poster, or clinical shadowing."
+      },
+      {
+        "year": "Year 4: Senior",
+        "theme": "Physical Chem & Exit Ramp",
+        "classes": [
+          "Physical / Biophysical Chemistry",
+          "Advanced Electives (Immunology, Pharmacology)",
+          "Senior Research Thesis"
+        ],
+        "milestone": "Apply to Ph.D. ($0 + stipend), PA/ABSN/Perfusion, or entry Biotech / FAS jobs."
+      }
+    ],
+    "env_eng": [
+      {
+        "year": "Year 1: Freshman",
+        "theme": "Engineering Math & Science",
+        "classes": [
+          "General Chemistry I & II (with Labs)",
+          "Calculus I & II",
+          "Calculus-Based Physics I (Mechanics)",
+          "Intro to Engineering & Computing (MATLAB/Python)"
+        ],
+        "milestone": "Lock down calculus fundamentals and join engineering student chapters (SWE / ASCE)."
+      },
+      {
+        "year": "Year 2: Sophomore",
+        "theme": "DiffEq & Mechanics",
+        "classes": [
+          "Multivariable Calculus (Calc III) & Differential Equations",
+          "Calculus-Based Physics II (E&M)",
+          "Engineering Statics & Material/Energy Balances",
+          "Intro Environmental / Water Systems (Organic Chem at UA)"
+        ],
+        "milestone": "Attend engineering career fairs to land a paid summer internship."
+      },
+      {
+        "year": "Year 3: Junior",
+        "theme": "Hydraulics & Treatment",
+        "classes": [
+          "Fluid Mechanics & Hydraulics",
+          "Hydrology & Water Resources",
+          "Water & Wastewater Treatment Design",
+          "Environmental Chemistry & Microbiology"
+        ],
+        "milestone": "Paid summer engineering internship ($22–$32/hr) at consultancies or water agencies."
+      },
+      {
+        "year": "Year 4: Senior",
+        "theme": "Capstone & FE Exam",
+        "classes": [
+          "Senior Engineering Design Capstone (real water/remediation design)",
+          "Air Pollution Control & Hazardous Waste Remediation",
+          "Groundwater / Environmental Law Electives"
+        ],
+        "milestone": "Pass the NCEES FE exam (EIT) in spring and enter full-time engineering ($80k–$102k)."
+      }
+    ]
+  },
+  "key_differences": [
+    {
+      "dimension": "Math vs. Memorization",
+      "biochem": "Lighter math (Calc I–II, conceptual/algebra physics), but intense flashcard & pathway memorization (Organic Chem, Biochem).",
+      "env_eng": "Higher math (Calc I–III, DiffEq, Fluid Mechanics), but very low rote memorization—structured problem sets over flashcards."
+    },
+    {
+      "dimension": "Grad School & Debt",
+      "biochem": "Ph.D. is $0 tuition + $42k–$48k/yr CA stipend (5–6 yrs); PA/CRNA/Med School runs $105k–$425k in tuition/COA.",
+      "env_eng": "$0 mandatory grad school—an ABET 4-yr B.S. is terminal. Pay scales to $150k–$220k+ via paid work + state PE / CIH license."
+    },
+    {
+      "dimension": "Daily Work Style",
+      "biochem": "Mostly indoor wet-lab benches—unless targeting Field Application Scientist (lab travel), CRNA/PA/Perfusion (OR/clinic), or Surgical Rep.",
+      "env_eng": "Natural 40%–60% hybrid: treatment plants, remediation/energy sites, and cleanroom audits paired with modeling and design."
+    },
+    {
+      "dimension": "Women in STEM",
+      "biochem": "60%+ of life-science degrees and ~50% of entry/mid biotech teams—immediate peer parity from Day 1.",
+      "env_eng": "Stands apart from mech/elec engineering with 45%–50%+ female undergrad cohorts and fast visibility into project leadership."
+    }
+  ],
+  "san_diego_employer_hubs": [
+    {
+      "track": "env_eng",
+      "sector": "San Diego Water, Environmental & Clean Energy Employers",
+      "corridor": "Downtown SD, Mission Valley, Carlsbad, Oceanside",
+      "employers": [
+        "City of San Diego Public Utilities (Pure Water)",
+        "San Diego County Water Authority",
+        "Carlsbad Desalination Plant",
+        "AECOM",
+        "Jacobs",
+        "Dudek",
+        "Black & Veatch",
+        "HDR",
+        "Brown and Caldwell",
+        "SDG&E (Grid & Clean Energy)"
+      ]
+    },
+    {
+      "track": "biochem",
+      "sector": "San Diego Biotech, Life Sciences & Health Systems",
+      "corridor": "Torrey Pines Mesa, Sorrento Valley, Carlsbad, Oceanside, La Jolla",
+      "employers": [
+        "Illumina",
+        "Thermo Fisher Scientific",
+        "Dexcom",
+        "Neurocrine Biosciences",
+        "Pfizer (La Jolla)",
+        "Vertex Pharmaceuticals",
+        "Genentech (Oceanside)",
+        "Eli Lilly",
+        "UC San Diego Health",
+        "Scripps Health",
+        "Sharp HealthCare",
+        "Kaiser Permanente"
+      ]
+    }
+  ],
+  "pathways": [
+    {
+      "id": "env_water_engineer",
+      "title": "Environmental & Water Resources Engineer",
+      "track": "env_eng",
+      "undergrad_major": "B.S. Environmental Engineering (ABET)",
+      "post_bs_years": "0 yrs (Terminal B.S.)",
+      "grad_cost": "$0 mandatory",
+      "licensing": "FE/EIT → PE License",
+      "pay": { "entry_min": 80, "entry_max": 92, "mid_min": 115, "mid_max": 138, "senior_min": 165, "senior_max": 210 },
+      "work_setting": "60% Office Design (CAD, hydraulic models), 40% Treatment Plant / Field Site Oversight",
+      "ai_resilience": "Very High",
+      "summary": "Core Env. Engineering career: designs and oversees Pure Water recycling, desalination, wastewater treatment, stormwater, and contamination remediation.",
+      "san_diego_employers": ["City of San Diego (Pure Water)", "San Diego County Water Authority", "Carlsbad Desalination Plant", "AECOM", "Jacobs", "Dudek", "Black & Veatch", "HDR"],
+      "timeline": [
+        "Senior Spring: Pass NCEES FE exam to earn Engineer-in-Training (EIT).",
+        "Years 1–4 Post-Grad: Gain supervised water/environmental design experience on full salary.",
+        "Year 4+: Pass PE exam for legal blueprint-stamping authority and senior pay."
+      ],
+      "daily_life": {
+        "years_1_3": "50/50 split between hydraulic/treatment modeling and field walk-throughs at pump stations or reclamation plants.",
+        "years_4_7": "Leads treatment design reports, permitting with regional water boards, and junior staff.",
+        "years_8_plus": "Directs multi-million-dollar water/environmental projects or consulting teams."
+      },
+      "fit_test": {
+        "love_if": "You want a 4-yr degree straight to six-figure security, like applied physics/chemistry, and want active site visits alongside office design.",
+        "skip_if": "You dislike calculus, differential equations, and regulatory/code design."
+      }
+    },
+    {
+      "id": "clean_energy_env_engineer",
+      "title": "Clean Energy & Sustainability Infrastructure Engineer",
+      "track": "env_eng",
+      "undergrad_major": "B.S. Environmental / Energy Systems Eng.",
+      "post_bs_years": "0 yrs (Terminal B.S.)",
+      "grad_cost": "$0 mandatory",
+      "licensing": "FE/EIT → PE License",
+      "pay": { "entry_min": 88, "entry_max": 102, "mid_min": 122, "mid_max": 145, "senior_min": 165, "senior_max": 225 },
+      "work_setting": "55% System Modeling & Permitting, 45% Solar, Battery Storage & Utility Site Walks",
+      "ai_resilience": "Very High",
+      "summary": "Applies environmental & systems engineering to utility-scale solar, battery storage (BESS), microgrids, and California's 2045 clean-grid transition.",
+      "san_diego_employers": ["SDG&E", "Southern California Edison", "NextEra Energy", "Fluence Energy", "Burns & McDonnell", "NV5"],
+      "timeline": [
+        "Senior Spring: Pass NCEES FE exam.",
+        "Years 1–4 Post-Grad: Work on utility solar, battery safety, and energy/permitting engineering.",
+        "Year 4+: Earn PE license to lead utility interconnection and clean-infrastructure projects."
+      ],
+      "daily_life": {
+        "years_1_3": "Models energy systems/interconnections and conducts field inspections at battery storage and solar sites.",
+        "years_4_7": "Leads utility filings, compliance, and substation/microgrid buildouts.",
+        "years_8_plus": "Directs clean energy infrastructure deployments or engineering practices."
+      },
+      "fit_test": {
+        "love_if": "You want high starting engineering pay driving physical clean-energy & decarbonization projects.",
+        "skip_if": "You prefer biological/wet-lab science over energy and utility infrastructure."
+      }
+    },
+    {
+      "id": "cih_biotech_ehs",
+      "title": "Biotech EHS / Industrial Hygiene Engineer (CIH)",
+      "track": "both",
+      "undergrad_major": "B.S. Env. Engineering, Chemistry, or Biochem",
+      "post_bs_years": "0 yrs (4 yrs work for CIH)",
+      "grad_cost": "$0 mandatory",
+      "licensing": "ASP → CSP → CIH",
+      "pay": { "entry_min": 75, "entry_max": 88, "mid_min": 105, "mid_max": 128, "senior_min": 150, "senior_max": 185 },
+      "work_setting": "60% On-Site Biotech Cleanrooms & Labs, 40% Safety & Compliance",
+      "ai_resilience": "Maximum",
+      "summary": "The bridge career between both majors: protects San Diego biotech labs and cleanrooms via air/ventilation engineering, biosafety, and hazardous waste control.",
+      "san_diego_employers": ["Illumina", "Neurocrine Biosciences", "Pfizer (La Jolla)", "Vertex", "Genentech (Oceanside)", "UC San Diego Health EHS", "General Atomics"],
+      "timeline": [
+        "Undergrad: B.S. in Env. Eng., Chemistry, or Biochem.",
+        "Years 1–3 Post-Grad: Work in biotech lab safety / industrial hygiene (earn HAZWOPER & ASP).",
+        "Year 4+: Pass board exam for Certified Industrial Hygienist (CIH) and/or CSP."
+      ],
+      "daily_life": {
+        "years_1_3": "Walks active Torrey Pines/Carlsbad biotech campuses—testing fume hoods, cleanroom airflow, and chemical safety.",
+        "years_4_7": "Designs biosafety containment procedures and manages Cal/OSHA & environmental compliance.",
+        "years_8_plus": "Director of Environmental Health & Safety across multi-building biotech campuses."
+      },
+      "fit_test": {
+        "love_if": "You like chemistry/biology and environmental health, don't want to pipette all day, and enjoy active campus leadership.",
+        "skip_if": "You want a remote desk job or dislike regulatory safety protocols."
+      }
+    },
+    {
+      "id": "field_application_scientist",
+      "title": "Field Application Scientist (FAS)",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochemistry or Biology",
+      "post_bs_years": "0–2 yrs ($0 via B.S. + 2–4 yrs lab exp)",
+      "grad_cost": "$0 (or optional M.S.)",
+      "licensing": "Biotech instrumentation mastery",
+      "pay": { "entry_min": 95, "entry_max": 110, "mid_min": 120, "mid_max": 140, "senior_min": 155, "senior_max": 175 },
+      "work_setting": "Active travel across San Diego & SoCal biotech labs",
+      "ai_resilience": "Very High",
+      "summary": "The top non-desk, zero-grad-debt biotech path for Biochem majors: travels across Torrey Pines and Carlsbad labs training scientists on sequencers and instruments.",
+      "san_diego_employers": ["Illumina", "Thermo Fisher Scientific", "BD Biosciences", "Danaher", "Agilent", "10x Genomics"],
+      "timeline": [
+        "Years 0–3: B.S. Biochem + 2–4 yrs hands-on wet-lab work (Research Associate).",
+        "Year 2–4+: Step into Associate FAS / FAS supporting SoCal biotech accounts.",
+        "Years 6+: Senior FAS, Regional Manager, or Commercial Product Leadership."
+      ],
+      "daily_life": {
+        "years_1_3": "Visits different customer labs weekly to validate assays, install instruments, and troubleshoot live runs.",
+        "years_4_7": "Supports flagship biotech accounts and partners with sales/R&D teams.",
+        "years_8_plus": "Manages regional field application teams or product strategy."
+      },
+      "fit_test": {
+        "love_if": "You love biotech lab tech and people, and want a mobile, non-repetitive schedule instead of pipetting at one bench.",
+        "skip_if": "You dislike regional driving or live customer troubleshooting."
+      }
+    },
+    {
+      "id": "biochemist_phd",
+      "title": "Biochemist Ph.D. Scientist (Biotech R&D)",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochemistry or Molecular Biology",
+      "post_bs_years": "5–6 yrs (Ph.D.)",
+      "grad_cost": "$0 tuition + $42k–$48k/yr CA stipend",
+      "licensing": "Ph.D. Dissertation",
+      "pay": { "entry_min": 105, "entry_max": 120, "mid_min": 135, "mid_max": 160, "senior_min": 185, "senior_max": 230 },
+      "work_setting": "San Diego biopharma R&D labs & scientific strategy",
+      "ai_resilience": "Moderate–High",
+      "summary": "Leads drug discovery, protein engineering, and assay strategy in San Diego's top-3 national biotech hub—with 100% waived tuition and a paid Ph.D. stipend.",
+      "san_diego_employers": ["Pfizer (La Jolla)", "Eli Lilly", "Neurocrine Biosciences", "Vertex", "Takeda", "Bristol Myers Squibb", "Scripps Research"],
+      "timeline": [
+        "Undergrad: 1.5–2+ yrs wet-lab research + strong GPA.",
+        "Years 1–5/6: Fully funded Ph.D. ($0 tuition + ~$42k–$48k/yr coastal CA stipend).",
+        "Post-Ph.D.: Scientist I ($105k–$120k) → Senior Scientist → Director ($220k+)."
+      ],
+      "daily_life": {
+        "years_1_3": "Designs drug-discovery experiments, analyzes data, and mentors Research Associates.",
+        "years_4_7": "Leads therapeutic discovery programs across chemistry and biology teams.",
+        "years_8_plus": "Directs R&D departments or translational drug pipelines."
+      },
+      "fit_test": {
+        "love_if": "You love deep molecular puzzles, want to lead drug discovery, and want $0 grad school debt.",
+        "skip_if": "You dislike multi-year lab research or want full-time engineering income at age 22."
+      }
+    },
+    {
+      "id": "crna",
+      "title": "CRNA (Certified Registered Nurse Anesthetist)",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochem → 12–15 mo ABSN",
+      "post_bs_years": "5.5–6.5 yrs post-B.S.",
+      "grad_cost": "~$35k–$75k ABSN + ~$118k–$225k CRNA (earn $95k–$120k/yr as RN)",
+      "licensing": "RN + CCRN + DNP/DNAP + NBCRNA",
+      "pay": { "entry_min": 235, "entry_max": 255, "mid_min": 265, "mid_max": 300, "senior_min": 320, "senior_max": 400 },
+      "work_setting": "Hospital operating rooms & surgery centers; zero take-home charting",
+      "ai_resilience": "Maximum",
+      "summary": "High-autonomy OR anesthesia care via Biochem → Accelerated BSN → ICU nursing → 3-yr CRNA doctorate: physician-tier pay with zero medical residency.",
+      "san_diego_employers": ["UC San Diego Health", "Scripps Health", "Sharp HealthCare", "Kaiser Permanente", "Rady Children's"],
+      "timeline": [
+        "Year 1 Post-B.S.: Complete 12–15 mo Accelerated BSN (~$35k–$75k).",
+        "Years 2–3: Work as a SoCal ICU nurse earning $95k–$120k/yr + earn CCRN.",
+        "Years 4–6: 3-yr CRNA doctorate (Kaiser/CSUF, Loma Linda, USC) → $235k–$340k+."
+      ],
+      "daily_life": {
+        "years_1_3": "Manages OR anesthesia cases—airways, nerve blocks, and live cardiovascular stability.",
+        "years_4_7": "Specializes in cardiac, ortho/regional, or outpatient surgery schedules.",
+        "years_8_plus": "High-flexibility staff CRNA, 1099 locums ($400k+ upside), or Chief CRNA."
+      },
+      "fit_test": {
+        "love_if": "You stay calm in emergencies, love pharmacology/physiology, and want top clinical pay without 8–11 yrs of med school.",
+        "skip_if": "You don't want 1.5–2 yrs of bedside ICU nursing first."
+      }
+    },
+    {
+      "id": "cardiovascular_perfusionist",
+      "title": "Cardiovascular Perfusionist",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochemistry or Biology",
+      "post_bs_years": "2 yrs (M.S. Perfusion)",
+      "grad_cost": "~$25k–$50k total tuition",
+      "licensing": "ABCP Certified Clinical Perfusionist",
+      "pay": { "entry_min": 165, "entry_max": 185, "mid_min": 205, "mid_max": 240, "senior_min": 260, "senior_max": 310 },
+      "work_setting": "Cardiac ORs running the heart-lung bypass machine & ECMO",
+      "ai_resilience": "Maximum",
+      "summary": "Hidden-gem high-ROI clinical career: just 2 years of grad school (~$25k–$50k total tuition) to operate heart-lung bypass machines during open-heart surgery.",
+      "san_diego_employers": ["Scripps Prebys Cardiovascular Institute", "UCSD Sulpizio Cardiovascular Center", "Sharp Memorial", "Rady Children's", "Kaiser Permanente"],
+      "timeline": [
+        "Undergrad: Strong GPA (~3.69 median) + open-heart OR shadowing.",
+        "Years 1–2 Post-B.S.: 2-yr M.S. in Cardiovascular Perfusion (small 8–20 seat cohorts).",
+        "Year 2+: Pass ABCP boards → Enter cardiac ORs at $165k–$185k+."
+      ],
+      "daily_life": {
+        "years_1_3": "Controls blood oxygenation, pressure, and temperature on the heart-lung machine during cardiac surgeries.",
+        "years_4_7": "Handles complex transplants, pediatric cases, and ICU ECMO life support.",
+        "years_8_plus": "Chief Perfusionist or contracted cardiac perfusion group partner."
+      },
+      "fit_test": {
+        "love_if": "You love physiology and life-support tech and want elite pay from a 2-year degree.",
+        "skip_if": "You dislike emergency cardiac on-call shifts or high-stakes ORs."
+      }
+    },
+    {
+      "id": "physician_assistant",
+      "title": "Physician Assistant (PA — Surgical / Derm)",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochemistry or Biology",
+      "post_bs_years": "3–4 yrs post-B.S. (Patient care + 27-mo PA)",
+      "grad_cost": "~$105k–$170k tuition",
+      "licensing": "PA-C (PANCE Board Exam)",
+      "pay": { "entry_min": 125, "entry_max": 140, "mid_min": 155, "mid_max": 180, "senior_min": 195, "senior_max": 225 },
+      "work_setting": "Outpatient clinics (e.g., Dermatology) & OR surgical first-assisting",
+      "ai_resilience": "Very High",
+      "summary": "Diagnoses, prescribes, performs procedures, and assists in surgery in ~3–4 yrs post-B.S.—with freedom to switch specialties (Ortho → Derm) without residency.",
+      "san_diego_employers": ["UC San Diego Health", "Scripps Health", "Sharp HealthCare", "Kaiser Permanente", "San Diego Dermatology & Surgical Groups"],
+      "timeline": [
+        "Years 1–2 Post-B.S.: Log 1,000–2,000+ paid direct patient-care hours (MA, EMT, ER tech).",
+        "Years 2–4: Complete 27-mo M.S. PA program (~$105k–$170k) and pass PANCE.",
+        "Backup Note: Dermatology PA earns $150k–$225k+ without the 8-yr MD Derm bottleneck."
+      ],
+      "daily_life": {
+        "years_1_3": "Conducts patient exams, biopsies/suturing, or surgical assisting alongside physicians.",
+        "years_4_7": "Builds specialty autonomy in Dermatology, Orthopedics, or Emergency Med.",
+        "years_8_plus": "Lead Advanced Practice Provider or high-production specialty PA."
+      },
+      "fit_test": {
+        "love_if": "You want direct patient care and specialty flexibility in ~3–4 years.",
+        "skip_if": "You prefer lab bench science or dislike charting and patient care hours."
+      }
+    },
+    {
+      "id": "dermatologist_md",
+      "title": "Dermatologist / Physician (M.D. / D.O.)",
+      "track": "biochem",
+      "spotlight": true,
+      "undergrad_major": "B.S. Biochemistry or Biology (Pre-Med)",
+      "post_bs_years": "8 yrs (4 yr Med + 4 yr Residency)",
+      "grad_cost": "~$300k–$425k COA (avg debt ~$228k–$236k)",
+      "licensing": "USMLE / COMLEX + Derm Boards",
+      "pay": { "entry_min": 425, "entry_max": 525, "mid_min": 525, "mid_max": 625, "senior_min": 650, "senior_max": 750 },
+      "work_setting": "Predictable 35–42 hr/wk outpatient clinic & skin procedures; zero ER call",
+      "ai_resilience": "Very High",
+      "summary": "Peak physician earnings with predictable clinic hours and zero trauma call—balanced against an 8-yr timeline, $300k–$425k COA, and a hyper-competitive residency match (vs. Dermatology PA backup).",
+      "san_diego_employers": ["UC San Diego Health", "Scripps Clinic", "Kaiser Permanente", "Private SoCal Dermatology & Mohs Groups"],
+      "timeline": [
+        "Years 1–4 Post-B.S.: Medical school (~$300k–$425k COA; <5% CA MD admit rate).",
+        "Years 5–8: 1-yr internship + 3-yr Dermatology residency (~$65k–$80k/yr; ~59% MD / 30% DO Derm match).",
+        "General Physician benchmark: $250k–$450k+ across 7–11 total post-B.S. years."
+      ],
+      "daily_life": {
+        "years_1_3": "High-paced outpatient clinic: skin exams, biopsies, excisions, lasers, and Mohs procedures.",
+        "years_4_7": "Refines surgical/procedural efficiency on predictable daytime schedules.",
+        "years_8_plus": "Practice partner or Mohs surgeon ($650k–$750k+ in coastal SoCal)."
+      },
+      "fit_test": {
+        "love_if": "You want ultimate physician autonomy, visual pattern recognition, and predictable clinic hours.",
+        "skip_if": "You don't want 4 yrs general med school + 4 yrs residency + the Derm match gamble—consider Derm PA or CRNA."
+      }
+    }
+  ],
+  "fast_track_2yr": [
+    {
+      "title": "Radiation Therapist",
+      "credential": "A.S. / Post-Cert + ARRT (T) Board",
+      "cost_time": "~$10k–$35k (2 Yrs clinical + ~1–2 yrs prereqs/Rad Tech)",
+      "pay_entry": "$105k",
+      "pay_mid": "$155k",
+      "pay_senior": "$190k+",
+      "prerequisites": "CA public CCs (e.g., SD Mesa) rarely offer standalone Radiation Therapy—usually requires completing a 2-yr Radiologic Tech A.S. + CRT/ARRT first, then a post-cert (UCSD Health / City of Hope); or direct B.S. transfer (Loma Linda) needing Anatomy & Physiology w/ labs, Intro Physics, College Algebra+, Med Term & Psych.",
+      "vibe": "Operates linear accelerators delivering targeted cancer radiation (UCSD Moores, Scripps, City of Hope); predictable M–F hours; Max AI insulation."
+    },
+    {
+      "title": "Diagnostic Medical Sonographer",
+      "credential": "A.S. Degree + ARDMS Registry",
+      "cost_time": "~$6k–$35k (2 Yrs clinical + ~1 yr prereqs)",
+      "pay_entry": "$95k",
+      "pay_mid": "$130k",
+      "pay_senior": "$175k+",
+      "prerequisites": "Requires completed pre-entry coursework (plus waitlists/lotteries): Human Anatomy & Physiology w/ in-person lab (often B min at OCC), Intro/Radiologic Physics, College Math, Med Term, and USA aptitude exam (Cypress). In SD, Grossmont offers Cardiovascular/Echo Tech A.S. (Anatomy, Physiology + lab, Intro Chem).",
+      "vibe": "Active diagnostic ultrasound (Cardiac, Vascular, OB-GYN); high patient contact; strong female representation; Max AI insulation."
+    },
+    {
+      "title": "Registered Dental Hygienist (RDH)",
+      "credential": "A.S. Degree + State Clinical Board",
+      "cost_time": "~$10k–$40k (2 Yrs clinical + ~1–1.5 yrs lab prereqs)",
+      "pay_entry": "$100k",
+      "pay_mid": "$122k",
+      "pay_senior": "$150k+ ($55–$75/hr)",
+      "prerequisites": "Heavy science gates before applying (e.g., Southwestern College in Chula Vista): Human Anatomy, Human Physiology, General Microbiology, General Chem, and Organic/Biochem Chem—all w/ in-person labs, 3.0+ science GPA, and 5–7 yr recency.",
+      "vibe": "Direct preventive clinical care; exceptional schedule flexibility (3–4 days/wk); zero take-home charting; Max AI insulation."
+    },
+    {
+      "title": "Nuclear Medicine Technologist",
+      "credential": "A.S. / B.S. + NMTCB / ARRT License",
+      "cost_time": "~$15k–$35k (2 Yrs clinical + prereqs)",
+      "pay_entry": "$110k",
+      "pay_mid": "$145k",
+      "pay_senior": "$180k+",
+      "prerequisites": "CA public CC program (Moorpark) is post-licensure and requires already holding a Radiologic Tech A.S. + CRT/ARRT(R). Direct-entry programs (Loma Linda B.S. / Kaiser KPSAHS) require Anatomy & Physiology w/ labs, Gen Chem w/ lab, Intro Physics w/ lab, and College Algebra/Stats.",
+      "vibe": "Prepares and injects radiopharmaceuticals for PET/CT imaging; great applied chemistry/physics fit without grad school; Very High AI insulation."
+    },
+    {
+      "title": "Biomanufacturing Process Tech",
+      "credential": "Cert. / A.S. (MiraCosta Oceanside)",
+      "cost_time": "~$3k–$8k (1–2 Yrs; optional B.S. step-up)",
+      "pay_entry": "$65k",
+      "pay_mid": "$95k",
+      "pay_senior": "$130k+",
+      "prerequisites": "Lowest barrier to start in North County SD: Cert./A.S. at MiraCosta assumes high school chemistry and transfer-ready Math/English. Stepping up into MiraCosta's 4-yr B.S. in Biomanufacturing requires Gen Bio, Gen Chem I–II, Stats, and core BTEC labs (C or better).",
+      "vibe": "Active cleanroom bioreactor & purification operations in Oceanside/Carlsbad; fast entry, though management favors completing a B.S."
+    }
+  ],
+  "school_career_alignment": [
+    {
+      "school": "CSU",
+      "official_name": "Colorado State University",
+      "env_strengths": "Premier Water Pick: ABET B.S. Env. Eng., 45,000 sq ft Foothills Hydraulics Lab fed by Horsetooth Reservoir, Colorado Water Center.",
+      "biochem_strengths": "Strong Biochem & Molecular Biology next to the CDC plus pre-health advising & biomedical complex.",
+      "best_careers": ["Env. & Water Engineer", "Biochemist Ph.D.", "PA / FAS"]
+    },
+    {
+      "school": "UA",
+      "official_name": "The University of Arizona",
+      "env_strengths": "Top Crossover Pick: ABET B.S. in Chemical & Env. Engineering (uniquely includes Organic Chem!), WEST water-reuse center, NIEHS Superfund Center.",
+      "biochem_strengths": "AAU R1 Biochem powerhouse with BIO5 Institute, paid UBRP wet-labs, and on-campus Banner MD hospital system.",
+      "best_careers": ["Env. & Water Engineer", "Dermatologist / Pre-Med", "Biochemist Ph.D.", "FAS"]
+    },
+    {
+      "school": "ASU",
+      "official_name": "Arizona State University",
+      "env_strengths": "U.S. News #17 Env. Eng. (ABET B.S.E.), Global Futures Lab, Solar/Clean Energy Engineering, 4+1 B.S./M.S. tracks.",
+      "biochem_strengths": "Biodesign Institute labs and clinical/shadowing partnerships with Mayo Clinic (Scottsdale).",
+      "best_careers": ["Env. & Water Engineer", "Clean Energy Engineer", "PA / CRNA"]
+    },
+    {
+      "school": "SDSU",
+      "official_name": "San Diego State University",
+      "env_strengths": "Local SD Pipeline: Dedicated ABET B.S. Env. Eng. (impacted 2.7+ GPA gate), One Water Lab, internships at Dudek, AECOM & SD Water.",
+      "biochem_strengths": "Direct proximity to Torrey Pines/Sorrento Valley biotech, early undergrad bench access, and SDSU/UCSD Joint Ph.D.",
+      "best_careers": ["SD Water / Env. Engineer", "Field Application Scientist", "Biotech EHS (CIH)", "PA"]
+    },
+    {
+      "school": "OSU",
+      "official_name": "Oregon State University",
+      "env_strengths": "Co-Op ROI Pick: ABET B.S. Env. Eng. inside joint School of Chemical, Biological & Env. Eng. (CBEE), Clean Water REU & MECOP paid co-ops.",
+      "biochem_strengths": "Dedicated Biochem & Biophysics dept. (Linus Pauling Institute) and strong pharma/bioprocess internship ties.",
+      "best_careers": ["Env. & Water Engineer", "Field Application Scientist", "Biochemist Ph.D."]
+    },
+    {
+      "school": "UofU",
+      "official_name": "University of Utah",
+      "env_strengths": "No standalone Env. Eng. B.S. (Civil Eng. w/ Env. emphasis only), though strong WHAM water lab and geothermal/energy initiatives.",
+      "biochem_strengths": "#1 Medical Ecosystem on the list: on-campus U of U Health hospital, Huntsman Cancer Institute & ARUP Labs.",
+      "best_careers": ["Dermatologist / Pre-Med", "PA / CRNA / Perfusionist", "Biochemist Ph.D."]
+    },
+    {
+      "school": "UofSC",
+      "official_name": "University of South Carolina",
+      "env_strengths": "No standalone Env. Eng. B.S. (Civil Eng. B.S.E. w/ Env. concentration only; #73 Civil).",
+      "biochem_strengths": "ASBMB-accredited Biochemistry, 92% retention, and $3k Magellan undergrad research grants.",
+      "best_careers": ["Biochemist / Lab Track", "PA / Pre-Health", "Biotech EHS (CIH)"]
+    }
+  ]
+}
