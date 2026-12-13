@@ -1399,7 +1399,6 @@
                                         <a id="linkOfficial" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px;"><i class="fas fa-globe"></i> Official Site</a>
                                         <a id="linkAdmissions" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #27ae60;"><i class="fas fa-user-graduate"></i> Admissions</a>
                                         <a id="linkBio" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #8e44ad;"><i class="fas fa-dna"></i> Biochem / Bio Dept</a>
-                                        <a id="linkEnvEng" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #0e7490;"><i class="fas fa-leaf"></i> Env. Engineering</a>
                                         <a id="linkHousing" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #e67e22;"><i class="fas fa-bed"></i> Housing & Dorms</a>
                                         <a id="linkTuition" href="#" target="_blank" class="action-btn" style="font-size: 11px; padding: 4px 10px; background-color: #16a085;"><i class="fas fa-dollar-sign"></i> Tuition & Costs</a>
                                     </div>
@@ -1546,18 +1545,8 @@
                         <!-- Sticky Track Switcher & Jump Nav -->
                         <div class="career-sticky-bar">
                             <div style="display: flex; align-items: center; gap: 10px; flex-wrap: wrap;">
-                                <span style="font-size: 13px; font-weight: 700; color: #334155;">Focus View:</span>
-                                <div class="track-toggle-group" id="careerTrackToggle">
-                                    <button type="button" class="track-toggle-btn active" data-track="both" onclick="setCareerTrackFilter('both')">
-                                        <i class="fas fa-columns"></i> Compare Both
-                                    </button>
-                                    <button type="button" class="track-toggle-btn" data-track="biochem" onclick="setCareerTrackFilter('biochem')">
-                                        <i class="fas fa-dna"></i> Biochem
-                                    </button>
-                                    <button type="button" class="track-toggle-btn" data-track="env_eng" onclick="setCareerTrackFilter('env_eng')">
-                                        <i class="fas fa-leaf"></i> Env. Engineering
-                                    </button>
-                                </div>
+                                <span style="font-size: 13px; font-weight: 700; color: #334155;">Focus:</span>
+                                <span class="track-toggle-btn active" style="cursor: default;"><i class="fas fa-dna"></i> Biology / Biochemistry</span>
                             </div>
                             <div class="career-jump-nav">
                                 <a class="jump-pill" href="#careerOverviewSection">At a Glance</a>
@@ -1572,7 +1561,7 @@
                         <!-- Section 1: TL;DR & Freshman Overlap -->
                         <div class="profile-section" id="careerOverviewSection">
                             <div class="profile-section-title">
-                                <i class="fas fa-compass"></i> Biochem vs. Env. Engineering at a Glance
+                                <i class="fas fa-compass"></i> Biochem &amp; Biology at a Glance
                             </div>
                             <div class="takeaways-grid" id="careerTldrGrid" style="margin-bottom: 18px;"></div>
                             <div class="overlap-box" id="careerOverlapBox"></div>
@@ -1581,12 +1570,9 @@
                         <!-- Section 2: General 4-Year Classes & Key Differences -->
                         <div class="profile-section" id="careerClassesSection">
                             <div class="profile-section-title">
-                                <i class="fas fa-graduation-cap"></i> What 4-Year Classes Look Like &amp; Key Trade-Offs
+                                <i class="fas fa-graduation-cap"></i> What 4-Year Classes Look Like
                             </div>
-                            <div class="four-year-columns" id="careerFourYearGrid" style="margin-bottom: 20px;"></div>
-                            <div class="table-responsive">
-                                <table class="career-table" id="careerKeyDiffTable"></table>
-                            </div>
+                            <div class="four-year-columns" id="careerFourYearGrid" style="margin-bottom: 10px;"></div>
                         </div>
 
                         <!-- Section 3: Pay Scales & San Diego Employers -->
@@ -1635,7 +1621,7 @@
                         <!-- Section 5: School-to-Career Fit -->
                         <div class="profile-section" id="careerSchoolFitSection">
                             <div class="profile-section-title">
-                                <i class="fas fa-university"></i> Your 7 Target Schools: Biochem vs. Env. Engineering Fit
+                                <i class="fas fa-university"></i> Your 7 Target Schools: Biochem &amp; Biology Fit
                             </div>
                             <div class="table-responsive">
                                 <table class="career-table" id="careerSchoolFitTable"></table>
@@ -1674,7 +1660,7 @@
         const careerJsonUrl = "career_data.json";
 
         let careerData = null;
-        let activeCareerTrack = 'both';
+        let activeCareerTrack = 'biochem';
         let activeCareerSubFilter = 'all';
         let activeCareerId = null;
         let careerPayChartInstance = null;
@@ -1715,7 +1701,7 @@
 
         async function loadJSONData() {
             try {
-                const response = await fetch(jsonUrl);
+                const response = await fetch(jsonUrl, { cache: 'no-store' });
                 if (!response.ok) throw new Error(`HTTP error ${response.status}`);
                 const jsonData = await response.json();
 
@@ -2205,10 +2191,6 @@
             document.getElementById('linkOfficial').href = links.official || '#';
             document.getElementById('linkAdmissions').href = resolveInstitutionalLink(links, 'admissions', 'admissions future students', officialTitle);
             document.getElementById('linkBio').href = resolveInstitutionalLink(links, 'bio_dept', 'biochemistry biology undergraduate', officialTitle);
-            const linkEnvEng = document.getElementById('linkEnvEng');
-            if (linkEnvEng) {
-                linkEnvEng.href = resolveInstitutionalLink(links, 'env_eng_dept', 'environmental engineering undergraduate', officialTitle);
-            }
             const linkHousing = document.getElementById('linkHousing');
             if (linkHousing) {
                 linkHousing.href = resolveInstitutionalLink(links, 'housing', 'housing dorms residence halls', officialTitle);
@@ -2724,7 +2706,7 @@
 
         async function loadCareerData() {
             try {
-                const resp = await fetch(careerJsonUrl);
+                const resp = await fetch(careerJsonUrl, { cache: 'no-store' });
                 if (!resp.ok) throw new Error(`HTTP error ${resp.status}`);
                 careerData = await resp.json();
                 renderCareerGuide();
@@ -2783,34 +2765,32 @@
             }
 
             const overlapEl = document.getElementById('careerOverlapBox');
-            const ov = careerData.freshman_overlap;
-            if (overlapEl && ov) {
-                const showBio = activeCareerTrack === 'both' || activeCareerTrack === 'biochem';
-                const showEnv = activeCareerTrack === 'both' || activeCareerTrack === 'env_eng';
+            if (overlapEl) {
                 overlapEl.innerHTML = `
-                    <div style="font-size: 15px; font-weight: 700; color: #0066cc; margin-bottom: 4px;">
-                        <i class="fas fa-code-branch"></i> ${escapeHtml(ov.headline)}
+                    <div style="font-size: 15px; font-weight: 700; color: #1e293b; margin-bottom: 10px;">
+                        <i class="fas fa-route" style="color: #6b21a8;"></i> 4 Exit Ramps After a Bio / Biochem B.S.
                     </div>
-                    <p style="font-size: 13px; color: #334155; margin-bottom: 12px;">${escapeHtml(ov.summary)}</p>
-                    <div class="overlap-shared-core">
-                        <div style="font-size: 12px; font-weight: 700; color: #0066cc; text-transform: uppercase; letter-spacing: 0.4px; margin-bottom: 6px;">
-                            Shared Year 1 Core (Keeps Both Doors Open)
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 10px;">
+                        <div style="background: #fff; border: 1px solid #e2e8f0; border-top: 3px solid #16a34a; border-radius: 8px; padding: 12px;">
+                            <div style="font-size: 11px; font-weight: 700; color: #16a34a; text-transform: uppercase;">0 Yrs Grad ($0 Debt)</div>
+                            <div style="font-size: 15px; font-weight: 700; color: #0f172a; margin: 4px 0;">$65k–$115k</div>
+                            <div style="font-size: 12px; color: #475569;">Biotech Lab / Field Application Scientist (FAS)</div>
                         </div>
-                        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
-                            ${(ov.shared_year_1 || []).map(c => `<span class="career-pill pill-both">${escapeHtml(c)}</span>`).join('')}
+                        <div style="background: #fff; border: 1px solid #e2e8f0; border-top: 3px solid #0284c7; border-radius: 8px; padding: 12px;">
+                            <div style="font-size: 11px; font-weight: 700; color: #0284c7; text-transform: uppercase;">2–3 Yrs Clinical</div>
+                            <div style="font-size: 15px; font-weight: 700; color: #0f172a; margin: 4px 0;">$140k–$260k+</div>
+                            <div style="font-size: 12px; color: #475569;">PA, Perfusionist, or CRNA</div>
                         </div>
-                    </div>
-                    <div class="overlap-branches" style="grid-template-columns: ${showBio && showEnv ? 'repeat(2, 1fr)' : '1fr'};">
-                        ${showBio ? `
-                        <div class="overlap-branch biochem-branch">
-                            <div style="font-size: 13px; font-weight: 700; color: #6b21a8; margin-bottom: 6px;"><i class="fas fa-dna"></i> Year 2 Fork → Biochemistry</div>
-                            <ul class="year-class-list" style="margin-bottom: 0;">${(ov.biochem_year_2_pivot || []).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
-                        </div>` : ''}
-                        ${showEnv ? `
-                        <div class="overlap-branch env-branch">
-                            <div style="font-size: 13px; font-weight: 700; color: #0e7490; margin-bottom: 6px;"><i class="fas fa-leaf"></i> Year 2 Fork → Env. Engineering</div>
-                            <ul class="year-class-list" style="margin-bottom: 0;">${(ov.env_eng_year_2_pivot || []).map(item => `<li>${escapeHtml(item)}</li>`).join('')}</ul>
-                        </div>` : ''}
+                        <div style="background: #fff; border: 1px solid #e2e8f0; border-top: 3px solid #7c3aed; border-radius: 8px; padding: 12px;">
+                            <div style="font-size: 11px; font-weight: 700; color: #7c3aed; text-transform: uppercase;">Funded Ph.D. ($0 Tuition)</div>
+                            <div style="font-size: 15px; font-weight: 700; color: #0f172a; margin: 4px 0;">$150k–$250k+</div>
+                            <div style="font-size: 12px; color: #475569;">Biotech / Pharma R&amp;D Scientist</div>
+                        </div>
+                        <div style="background: #fff; border: 1px solid #e2e8f0; border-top: 3px solid #dc2626; border-radius: 8px; padding: 12px;">
+                            <div style="font-size: 11px; font-weight: 700; color: #dc2626; text-transform: uppercase;">Med School (8+ Yrs)</div>
+                            <div style="font-size: 15px; font-weight: 700; color: #0f172a; margin: 4px 0;">$350k–$750k</div>
+                            <div style="font-size: 12px; color: #475569;">M.D. / D.O. (e.g., Dermatology)</div>
+                        </div>
                     </div>
                 `;
             }
@@ -2994,10 +2974,18 @@
                 return;
             }
 
+            const pathTypeBadge = (p) => {
+                const post = (p.post_bs_years || '').toLowerCase();
+                if (post.startsWith('0')) return '<span class="career-pill" style="background:#dcfce7;color:#15803d;border:1px solid #bbf7d0;">0 Yrs Grad ($0 Debt)</span>';
+                if (post.includes('ph.d')) return '<span class="career-pill" style="background:#f3e8ff;color:#6b21a8;border:1px solid #e9d5ff;">Funded Ph.D. ($0 Tuition)</span>';
+                if (post.includes('8')) return '<span class="career-pill" style="background:#fee2e2;color:#b91c1c;border:1px solid #fecaca;">Med School (8+ Yrs)</span>';
+                return '<span class="career-pill" style="background:#e0f2fe;color:#0369a1;border:1px solid #bae6fd;">Clinical Grad (2–3 Yrs)</span>';
+            };
+
             grid.innerHTML = list.map(p => `
                 <div class="career-card track-${escapeHtml(p.track)} ${activeCareerId === p.id ? 'selected-card' : ''}" onclick="openCareerDetail('${escapeHtml(p.id)}')">
                     <div style="display: flex; justify-content: space-between; align-items: flex-start; gap: 6px; flex-wrap: wrap;">
-                        ${trackLabelBadge(p.track)}
+                        ${pathTypeBadge(p)}
                         ${p.spotlight ? '<span class="career-pill pill-amber"><i class="fas fa-star"></i> Lifestyle Spotlight</span>' : ''}
                     </div>
                     <div>

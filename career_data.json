@@ -282,6 +282,34 @@
       }
     },
     {
+      "id": "biotech_research_associate",
+      "title": "Biotech Research Associate (B.S.)",
+      "track": "biochem",
+      "undergrad_major": "B.S. Biochemistry or Biology",
+      "post_bs_years": "0 yrs ($0 grad debt)",
+      "grad_cost": "$0",
+      "licensing": "None required",
+      "pay": { "entry_min": 65, "entry_max": 80, "mid_min": 85, "mid_max": 105, "senior_min": 105, "senior_max": 125 },
+      "work_setting": "San Diego wet-lab (Torrey Pines / Sorrento Valley)",
+      "ai_resilience": "High",
+      "summary": "The classic straight-out-of-college biotech job: running assays, PCR, cell culture, and protein purification in San Diego pharma/biotech labs.",
+      "san_diego_employers": ["Illumina", "Pfizer La Jolla", "Eli Lilly", "Vertex", "Bristol Myers Squibb", "Thermo Fisher"],
+      "timeline": [
+        "Years 0–1: B.S. Biochem + undergraduate wet-lab or summer internship.",
+        "Years 1–4: Research Associate I/II running assays and supporting drug discovery.",
+        "Years 5+: Senior Associate, Lab Manager, or pivot to FAS / funded Ph.D."
+      ],
+      "daily_life": {
+        "years_1_3": "Pipetting, running PCR/ELISA/flow cytometry, culturing cells, and logging lab data.",
+        "years_4_7": "Owns assay development, trains junior associates, and presents data to project teams.",
+        "years_8_plus": "Leads lab operations or transitions into commercial/FAS or management roles."
+      },
+      "fit_test": {
+        "love_if": "You want to start earning $65k–$80k right after college with $0 grad debt and hands-on lab work.",
+        "skip_if": "You want $150k+ long-term without going back for a Ph.D., clinical grad school, or moving into FAS."
+      }
+    },
+    {
       "id": "field_application_scientist",
       "title": "Field Application Scientist (FAS)",
       "track": "biochem",
